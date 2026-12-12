@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 3,
+  "revision": "e571de9c205145744ed2aa0a",
+  "history": {},
+  "product": "斗罗纪元·四时长卷 v3.0",
+  "version": "3.0",
+  "releasedAt": "2026-12-12T18:36:29.032Z",
+  "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
+  "branch": "main",
+  "changelog": [
+    "更新四个时代与神界的剧情时间线、剧情触发及世界线分歧记录。",
+    "调整状态栏增量更新、分项锁定、记忆检索、存档管理和移动端操作。",
+    "本次为独立发行起点。旧版请先按迁移说明更新一次，之后恢复自动更新。"
+  ],
+  "components": {
+    "scripts": {
+      "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+      "version": "3.0",
+      "path": "releases/e571de9c205145744ed2aa0a/scripts.json",
+      "sha256": "b836ad24389159c4de347b68d97ab4c98b82634326ed2f99d023911cbcb4d987",
+      "bytes": 2665852
+    },
+    "regex": {
+      "label": "角色卡正则规则",
+      "version": "3.0",
+      "path": "releases/e571de9c205145744ed2aa0a/regex.json",
+      "sha256": "7d534c72e9aa8a6bca71a353b754e3b64169ddb0ad1508768c8fba746195d168",
+      "bytes": 3420
+    },
+    "worldbook": {
+      "label": "主世界书（斗罗纪元·四时长卷 v3.0）",
+      "version": "3.0",
+      "path": "releases/e571de9c205145744ed2aa0a/worldbook.json",
+      "sha256": "88d6608d4521fde15694a4ccc9b6e1111801f388784d056006ed9071b2523ee3",
+      "bytes": 2481230
+    },
+    "preset": {
+      "label": "配套预设（k喵之神v3.0）",
+      "version": "3.0",
+      "path": "releases/e571de9c205145744ed2aa0a/preset.json",
+      "sha256": "7bbc20a2a6ca2f7eea1933436b17b5882ca8c90ba631f543f35addf3f393a6fc",
+      "bytes": 394785
+    },
+    "cardMeta": {
+      "label": "角色卡开场白与描述（按需勾选）",
+      "version": "3.0",
+      "path": "releases/e571de9c205145744ed2aa0a/card-meta.json",
+      "sha256": "54f5a881c160f6cd14c00a10714ba19dd20bfca1ecbb11b1404fcbae73bfc04a",
+      "bytes": 426523
+    }
+  }
+}

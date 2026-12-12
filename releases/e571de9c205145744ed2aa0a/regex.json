@@ -1,0 +1,90 @@
+{
+  "version": "3.0",
+  "regex_scripts": [
+    {
+      "id": "douluo-card-strip-opening-v1",
+      "scriptName": "斗罗纪元·开局前端不进上下文",
+      "findRegex": "/^\\s*```html[\\s\\S]*?douluo-opening-shell-v1[\\s\\S]*?<\\/html>\\s*```\\s*/i",
+      "replaceString": "",
+      "trimStrings": [],
+      "substituteRegex": 0,
+      "disabled": false,
+      "markdownOnly": false,
+      "promptOnly": true,
+      "runOnEdit": false,
+      "minDepth": null,
+      "maxDepth": null,
+      "placement": [
+        2
+      ]
+    },
+    {
+      "replaceString": "",
+      "trimStrings": [],
+      "substituteRegex": 0,
+      "disabled": false,
+      "markdownOnly": false,
+      "promptOnly": true,
+      "runOnEdit": true,
+      "minDepth": null,
+      "maxDepth": null,
+      "placement": [
+        2
+      ],
+      "id": "douluo-card-strip-cot-v1",
+      "scriptName": "斗罗纪元·思维链不进上下文",
+      "findRegex": "/<(Thought|think|thinking|cot|kcat|kcat_think|kcat_thought|K猫|推演|思考|think_nya|report_nya)~?(?=[\\s>])[^>]*>((?:(?!<\\/\\1~?\\s*>)[\\s\\S])*?)<\\/\\1~?\\s*>(?:[ \\t]*<!--\\s*<\\/think>\\s*-->)?|<(Thought|think|thinking|cot|kcat|kcat_think|kcat_thought|K猫|推演|思考|think_nya|report_nya)~?(?=[\\s>])[^>]*>((?:(?!<\\/\\3~?\\s*>)[\\s\\S])*?)(?=[ \\t]*(?:\\r?\\n)?[ \\t]*<douluo_scene(?=[\\s/>]))/gi"
+    },
+    {
+      "replaceString": "",
+      "trimStrings": [],
+      "substituteRegex": 0,
+      "disabled": false,
+      "markdownOnly": false,
+      "promptOnly": true,
+      "runOnEdit": true,
+      "minDepth": null,
+      "maxDepth": null,
+      "placement": [
+        2
+      ],
+      "id": "douluo-card-strip-choices-v1",
+      "scriptName": "斗罗纪元·行动选项不进上下文",
+      "findRegex": "/<(douluo_choices|action_choices|selection|selections|options)(?=[\\s>])[^>]*>((?:(?!<\\/\\1\\s*>)[\\s\\S])*?)<\\/\\1\\s*>|<(douluo_choices|action_choices|selection|selections|options)(?=[\\s>])[^>]*>((?:(?!<\\/\\3\\s*>)[\\s\\S])*?)(?=<(?:parallel_world|douluo_state|math)\\b|$)/gi"
+    },
+    {
+      "replaceString": "",
+      "trimStrings": [],
+      "substituteRegex": 0,
+      "disabled": false,
+      "markdownOnly": false,
+      "promptOnly": true,
+      "runOnEdit": true,
+      "minDepth": null,
+      "maxDepth": null,
+      "placement": [
+        2
+      ],
+      "id": "douluo-hide-parallel-prompt-v1",
+      "scriptName": "斗罗纪元·平行世界不进上下文",
+      "findRegex": "/<parallel_world(?=[\\s>])[^>]*>((?:(?!<\\/parallel_world\\s*>)[\\s\\S])*?)<\\/parallel_world\\s*>|<parallel_world(?=[\\s>])[^>]*>((?:(?!<\\/parallel_world\\s*>)[\\s\\S])*?)(?=<(?:douluo_state|math)\\b|$)/gi"
+    },
+    {
+      "replaceString": "",
+      "trimStrings": [],
+      "substituteRegex": 0,
+      "disabled": false,
+      "markdownOnly": true,
+      "promptOnly": true,
+      "runOnEdit": true,
+      "minDepth": null,
+      "maxDepth": null,
+      "placement": [
+        2
+      ],
+      "id": "douluo-hide-state-tag-v1",
+      "scriptName": "斗罗纪元·隐藏状态更新标签",
+      "findRegex": "/<douluo_state(?=[\\s>])[^>]*>(?:(?!<douluo_state(?=[\\s>]))[\\s\\S])*?<\\/douluo_state\\s*>|<douluo_state(?=[\\s>])[^>]*>[ \\t]*(?:\\r?\\n)?[ \\t]*```(?:json)?[\\s\\S]*?```|<douluo_state(?=[\\s>])[^>]*>[ \\t]*\\{[^\\r\\n]*\\}|<douluo_memory(?=[\\s>])[^>]*>(?:(?!<douluo_memory(?=[\\s>]))[\\s\\S])*?<\\/douluo_memory\\s*>/gi"
+    }
+  ]
+}
