@@ -93,6 +93,60 @@
         "bytes": 426527
       }
     },
+    "5d8e3fe472c6a0dbc7d93248": {
+      "scripts": {
+        "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+        "version": "3.0.1",
+        "path": "releases/5d8e3fe472c6a0dbc7d93248/scripts.json",
+        "sha256": "2155ae6fb70ee75eef7030119ccfd03747f1ab784945ce2a40c07f14e1e88d9f",
+        "bytes": 2783403
+      },
+      "regex": {
+        "label": "角色卡正则规则",
+        "version": "3.0.1",
+        "path": "releases/f10e8b7b3ee88321aa1149f6/regex.json",
+        "sha256": "4a5ee509c506a36cd361ef415da12b259879823837acd665e96959f4780b2708",
+        "bytes": 3422
+      },
+      "worldbook": {
+        "label": "主世界书（斗罗纪元·四时长卷 v3.0.1）",
+        "version": "3.0.1",
+        "path": "releases/f10e8b7b3ee88321aa1149f6/worldbook.json",
+        "sha256": "27d98e46f90c1f2d3dca8e33459a97a82902501b07193b0d2bc6b67e565ae190",
+        "bytes": 2484057
+      },
+      "preset": {
+        "label": "配套预设（k喵之神v3.0.1）",
+        "version": "3.0.1",
+        "path": "releases/f10e8b7b3ee88321aa1149f6/preset.json",
+        "sha256": "ca21142eb49f78af1f6b3d6591b6f7fc172825678bcb9e791f9813bb54c33dd5",
+        "bytes": 395297,
+        "promptDelta": {
+          "from": "e571de9c205145744ed2aa0a",
+          "rows": [
+            {
+              "identifier": "douluo_core_world",
+              "before": "ee4b962c89d2d922bf9137523d29a948ce37f9270d2c133bf987ead34ca030f1"
+            },
+            {
+              "identifier": "douluo_commit_contract",
+              "before": "9f86f9953eebcfbac0d67836735652b5241e84de23ee36fdb9a26f10e31b4331"
+            },
+            {
+              "identifier": "douluo_state_schema",
+              "before": "0bb8dad5cf0b287a303efcfe332a9c24cd7d7d8b5a689af38754748fcb24a345"
+            }
+          ]
+        }
+      },
+      "cardMeta": {
+        "label": "角色卡开场白与描述（按需勾选）",
+        "version": "3.0.1",
+        "path": "releases/f10e8b7b3ee88321aa1149f6/card-meta.json",
+        "sha256": "530b4594096ebd628513db860e80a5e4ca8deca7649e2a09c47c0d5f4dded5f6",
+        "bytes": 426527
+      }
+    },
     "7579764c80de5e3cbcadd2b5": {
       "scripts": {
         "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
