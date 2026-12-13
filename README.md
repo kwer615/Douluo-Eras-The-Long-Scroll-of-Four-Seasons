@@ -2,9 +2,9 @@
 
 Douluo Eras · The Long Scroll of the Four Seasons
 
-当前版本 **v3.0.3**
+当前版本 **v3.0.4**
 
-[角色卡 PNG](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/%E6%96%97%E7%BD%97%E7%BA%AA%E5%85%83%C2%B7%E5%9B%9B%E6%97%B6%E9%95%BF%E5%8D%B7%20v3.0.3.png) · [配套预设 JSON](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/k%E5%96%B5%E4%B9%8B%E7%A5%9Ev3.0.3.json) · [安装和迁移](./MIGRATION.md) · [更新日志](./CHANGELOG.md)
+[角色卡 PNG](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/%E6%96%97%E7%BD%97%E7%BA%AA%E5%85%83%C2%B7%E5%9B%9B%E6%97%B6%E9%95%BF%E5%8D%B7%20v3.0.4.png) · [配套预设 JSON](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/k%E5%96%B5%E4%B9%8B%E7%A5%9Ev3.0.4.json) · [安装和迁移](./MIGRATION.md) · [更新日志](./CHANGELOG.md)
 
 支持本仓库的公开版 3.0、3.0.1 和 3.0.2 可在状态栏原地更新。进入角色后显示升级后的版本，保留原有存档、预设和世界书绑定。首次安装请分别下载上面的两个文件。
 
@@ -18,10 +18,10 @@ Douluo Eras · The Long Scroll of the Four Seasons
 
 ## 本次更新
 
-- 状态栏更新、记忆总结和逐轮重总结接入 K 猫工具通道，支持自动和强制工具模式，保留普通工具与纯 JSON。
-- 修复单楼总结忽略短摘要的问题，移除重总结的 8192 输出上限和 2000 字摘要拦截，保留不完整结果保护。
-- 状态栏更新、记忆总结和逐轮重总结新增 0～5 次失败重试，默认关闭，只重试失败的请求。
-- 指定楼层重总结与正常总结使用相同的状态栏更新规则，每轮只记录新增和变化。
-- 精简每轮附带的前情和状态信息，保留本轮原文，减少长存档重总结时的卡顿。
-- 重总结时显示上一轮暂存的进度，副模型输出被截断时暂停，保留原存档。
-- 启用向量后，重总结保存成功会自动补建有变化的向量，未变化的内容沿用原索引。
+- 状态栏按本轮正文更新，区分跨纪元穿越和转世，支持换历法、换武魂、人物离场、移除物品和清空装备。
+- 移除自动纠偏与旧值拦截，保留手动锁。修复背包物品被自动当成已装备魂骨或斗铠的问题。
+- 人物档案新增魂骨和斗铠，支持逐项锁定。人物和背包支持拖拽排序。
+- 纪元页新增存档导入、导出和恢复导入前备份。
+- 补齐自定义按钮中的通讯、锁定、音乐、字号、主题与存档入口，统一暗色模式标题颜色。
+- 减少切换栏目、删除和修改时的重复读写，精简副模型携带的旧档案，保留本轮正文。
+- 向量索引合并发送，超出接口容量后串行拆分。重新总结后清理失效索引，只补建有变化的内容。

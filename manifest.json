@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "12bfdf42f7422c149b3e648f",
+  "revision": "ecaf0d6980eddbbaaf4f3b8e",
   "history": {
     "e571de9c205145744ed2aa0a": {
       "scripts": {
@@ -384,67 +384,117 @@
         "sha256": "14a6a8fb25aa4caa2180e993ef5b321757789603b4c53b8bac62399a22a51103",
         "bytes": 426527
       }
+    },
+    "12bfdf42f7422c149b3e648f": {
+      "scripts": {
+        "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+        "version": "3.0.3",
+        "path": "releases/12bfdf42f7422c149b3e648f/scripts.json",
+        "sha256": "6e661d37cee2ac634a7d34079a54419ddbfd6e7458984022ac5a0cb21fa50796",
+        "bytes": 2825553
+      },
+      "regex": {
+        "label": "角色卡正则规则",
+        "version": "3.0.3",
+        "path": "releases/b68fc513bd7425a76b962546/regex.json",
+        "sha256": "f906e8daee9bf8eca6459915f8ee835486fad03f407e7ff2b52a831d8d8732d5",
+        "bytes": 3422
+      },
+      "worldbook": {
+        "label": "主世界书（斗罗纪元·四时长卷 v3.0.3）",
+        "version": "3.0.3",
+        "path": "releases/b68fc513bd7425a76b962546/worldbook.json",
+        "sha256": "97eaaaf4d7b18d3a386a74a76cf25d34c5d453bce2e84bfada9bb8e7afc01624",
+        "bytes": 2484057
+      },
+      "preset": {
+        "label": "配套预设（k喵之神v3.0.3）",
+        "version": "3.0.3",
+        "path": "releases/b68fc513bd7425a76b962546/preset.json",
+        "sha256": "abd316443aed762c4a770a63726e5768d1ab18c52775c3ad2c5f596da8407de9",
+        "bytes": 395297,
+        "promptDelta": {
+          "from": "aae0e1fec850276a78e3efc1",
+          "rows": [
+            {
+              "identifier": "douluo_state_schema",
+              "before": "80eafdd5594448181f01c6659d1a179c6874fccdb8e851f51fd2caf1bf591e8b"
+            }
+          ]
+        }
+      },
+      "cardMeta": {
+        "label": "角色卡开场白与描述（按需勾选）",
+        "version": "3.0.3",
+        "path": "releases/b68fc513bd7425a76b962546/card-meta.json",
+        "sha256": "14a6a8fb25aa4caa2180e993ef5b321757789603b4c53b8bac62399a22a51103",
+        "bytes": 426527
+      }
     }
   },
   "product": "斗罗纪元·四时长卷 v3.0",
   "version": "3.0",
-  "releasedAt": "2026-12-13T09:21:08.006Z",
+  "releasedAt": "2026-12-13T11:36:54.477Z",
   "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
   "branch": "main",
   "changelog": [
-    "状态栏更新、记忆总结和逐轮重总结接入 K 猫工具通道，支持自动和强制工具模式，保留普通工具与纯 JSON。",
-    "修复单楼总结忽略短摘要的问题，移除重总结的 8192 输出上限和 2000 字摘要拦截，保留不完整结果保护。",
-    "状态栏更新、记忆总结和逐轮重总结新增 0～5 次失败重试，默认关闭，只重试失败的请求。",
-    "指定楼层重总结与正常总结使用相同的状态栏更新规则，每轮只记录新增和变化。",
-    "精简每轮附带的前情和状态信息，保留本轮原文，减少长存档重总结时的卡顿。",
-    "重总结时显示上一轮暂存的进度，副模型输出被截断时暂停，保留原存档。",
-    "启用向量后，重总结保存成功会自动补建有变化的向量，未变化的内容沿用原索引。"
+    "状态栏按本轮正文更新，区分跨纪元穿越和转世，支持换历法、换武魂、人物离场、移除物品和清空装备。",
+    "移除自动纠偏与旧值拦截，保留手动锁。修复背包物品被自动当成已装备魂骨或斗铠的问题。",
+    "人物档案新增魂骨和斗铠，支持逐项锁定。人物和背包支持拖拽排序。",
+    "纪元页新增存档导入、导出和恢复导入前备份。",
+    "补齐自定义按钮中的通讯、锁定、音乐、字号、主题与存档入口，统一暗色模式标题颜色。",
+    "减少切换栏目、删除和修改时的重复读写，精简副模型携带的旧档案，保留本轮正文。",
+    "向量索引合并发送，超出接口容量后串行拆分。重新总结后清理失效索引，只补建有变化的内容。"
   ],
   "components": {
     "scripts": {
       "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
-      "version": "3.0.3",
-      "path": "releases/12bfdf42f7422c149b3e648f/scripts.json",
-      "sha256": "6e661d37cee2ac634a7d34079a54419ddbfd6e7458984022ac5a0cb21fa50796",
-      "bytes": 2825553
+      "version": "3.0.4",
+      "path": "releases/ecaf0d6980eddbbaaf4f3b8e/scripts.json",
+      "sha256": "e92e370ebdf692bdda0ec30f3f10569322a0c3ae43f2d8a932b29127725a0691",
+      "bytes": 2783574
     },
     "regex": {
       "label": "角色卡正则规则",
-      "version": "3.0.3",
-      "path": "releases/b68fc513bd7425a76b962546/regex.json",
-      "sha256": "f906e8daee9bf8eca6459915f8ee835486fad03f407e7ff2b52a831d8d8732d5",
+      "version": "3.0.4",
+      "path": "releases/ecaf0d6980eddbbaaf4f3b8e/regex.json",
+      "sha256": "8c3e77ecc4645df032608f125810f908b82c9a9b594a9a04908755cd1aea1b5d",
       "bytes": 3422
     },
     "worldbook": {
-      "label": "主世界书（斗罗纪元·四时长卷 v3.0.3）",
-      "version": "3.0.3",
-      "path": "releases/b68fc513bd7425a76b962546/worldbook.json",
-      "sha256": "97eaaaf4d7b18d3a386a74a76cf25d34c5d453bce2e84bfada9bb8e7afc01624",
+      "label": "主世界书（斗罗纪元·四时长卷 v3.0.4）",
+      "version": "3.0.4",
+      "path": "releases/ecaf0d6980eddbbaaf4f3b8e/worldbook.json",
+      "sha256": "46910cc2e210ec81f319934e2d7a77c6b04dcab12b24f6add2a234dbf81bf95d",
       "bytes": 2484057
     },
     "preset": {
-      "label": "配套预设（k喵之神v3.0.3）",
-      "version": "3.0.3",
-      "path": "releases/b68fc513bd7425a76b962546/preset.json",
-      "sha256": "abd316443aed762c4a770a63726e5768d1ab18c52775c3ad2c5f596da8407de9",
-      "bytes": 395297,
+      "label": "配套预设（k喵之神v3.0.4）",
+      "version": "3.0.4",
+      "path": "releases/ecaf0d6980eddbbaaf4f3b8e/preset.json",
+      "sha256": "b119c96681eec9a61bdd687f1e07e30391148e01df139835ad27f71171564a6f",
+      "bytes": 395992,
       "promptDelta": {
-        "from": "aae0e1fec850276a78e3efc1",
+        "from": "12bfdf42f7422c149b3e648f",
         "rows": [
           {
+            "identifier": "douluo_commit_contract",
+            "before": "c49b82dc060cedf00f5fc13134365b5e4ebb5c0ee117abe2d6dc644f0333dc7c"
+          },
+          {
             "identifier": "douluo_state_schema",
-            "before": "80eafdd5594448181f01c6659d1a179c6874fccdb8e851f51fd2caf1bf591e8b"
+            "before": "3a7d0cb19bf101185f4925361046f696f4c9715da5cc0ca24506fa204e4cca2d"
           }
         ]
       }
     },
     "cardMeta": {
       "label": "角色卡开场白与描述（按需勾选）",
-      "version": "3.0.3",
-      "path": "releases/b68fc513bd7425a76b962546/card-meta.json",
-      "sha256": "14a6a8fb25aa4caa2180e993ef5b321757789603b4c53b8bac62399a22a51103",
+      "version": "3.0.4",
+      "path": "releases/ecaf0d6980eddbbaaf4f3b8e/card-meta.json",
+      "sha256": "38621d539fe8cb4eb6fcda032525ada934d2bb031f08abf14ade1715a5ca194d",
       "bytes": 426527
     }
   },
-  "releaseVersion": "3.0.3"
+  "releaseVersion": "3.0.4"
 }
