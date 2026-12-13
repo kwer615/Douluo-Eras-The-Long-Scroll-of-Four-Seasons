@@ -2,11 +2,11 @@
 
 Douluo Eras · The Long Scroll of the Four Seasons
 
-当前版本 **v3.0.2**
+当前版本 **v3.0.3**
 
-[角色卡 PNG](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/%E6%96%97%E7%BD%97%E7%BA%AA%E5%85%83%C2%B7%E5%9B%9B%E6%97%B6%E9%95%BF%E5%8D%B7%20v3.0.2.png) · [配套预设 JSON](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/k%E5%96%B5%E4%B9%8B%E7%A5%9Ev3.0.2.json) · [安装和迁移](./MIGRATION.md) · [更新日志](./CHANGELOG.md)
+[角色卡 PNG](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/%E6%96%97%E7%BD%97%E7%BA%AA%E5%85%83%C2%B7%E5%9B%9B%E6%97%B6%E9%95%BF%E5%8D%B7%20v3.0.3.png) · [配套预设 JSON](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/k%E5%96%B5%E4%B9%8B%E7%A5%9Ev3.0.3.json) · [安装和迁移](./MIGRATION.md) · [更新日志](./CHANGELOG.md)
 
-支持本仓库的公开版 3.0 和 3.0.1 可在状态栏原地更新。进入角色后显示升级后的版本，保留原有存档、预设和世界书绑定。首次安装请分别下载上面的两个文件。
+支持本仓库的公开版 3.0、3.0.1 和 3.0.2 可在状态栏原地更新。进入角色后显示升级后的版本，保留原有存档、预设和世界书绑定。首次安装请分别下载上面的两个文件。
 
 从 2.9 或更早、无法识别本仓库的 3.0 升级，请先备份，再按迁移说明手动换卡一次。
 
@@ -18,6 +18,7 @@ Douluo Eras · The Long Scroll of the Four Seasons
 
 ## 本次更新
 
-- 从原文逐轮重建记忆和状态栏，每轮一次调用，全部完成后替换旧结果。锁定项和手写补记保留。
-- 统一角色卡、默认聊天标题、世界书和预设的版本显示，保留原有存档与绑定。
-- 修复逐轮总结与整段摘要、开局记录和自动章节重复带入前情的问题。
+- 指定楼层重总结与正常总结使用相同的状态栏更新规则，每轮只记录新增和变化。
+- 精简每轮附带的前情和状态信息，保留本轮原文，减少长存档重总结时的卡顿。
+- 重总结时显示上一轮暂存的进度，副模型输出被截断时暂停，保留原存档。
+- 启用向量后，重总结保存成功会自动补建有变化的向量，未变化的内容沿用原索引。
