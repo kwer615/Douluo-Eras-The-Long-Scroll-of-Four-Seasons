@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "7278c060bd5aaf8e682f8d0d",
+  "revision": "4f93f6ade449d67daeb49083",
   "history": {
     "e571de9c205145744ed2aa0a": {
       "scripts": {
@@ -768,10 +768,11 @@
   },
   "product": "斗罗纪元·四时长卷 v3.0",
   "version": "3.0",
-  "releasedAt": "2026-12-13T17:02:57.786Z",
+  "releasedAt": "2026-12-13T17:40:23.447Z",
   "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
   "branch": "main",
   "changelog": [
+    "修复外貌与衣着漏更胸乳、蜜穴的问题。肘击按点名栏位更新，窗口逐项显示写入结果、漏项和锁定原因。",
     "修复肘击结束后请求框仍计时、转动，以及默认头像被误报为人物变化的问题。接口报错时显示 HTTP 状态码。",
     "恢复人物外貌与衣着的分栏细节，日常更新、肘击和逐轮重新总结都可补写。换装保留未变信息，空白不覆盖已有描写。",
     "修正斗三、斗四世界书的机甲分级和机甲师协会说明，区分白级教学机甲与黄、紫、黑、红四级，红级即神级。",
@@ -794,9 +795,9 @@
     "scripts": {
       "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
       "version": "3.0.4",
-      "path": "releases/7278c060bd5aaf8e682f8d0d/scripts.json",
-      "sha256": "57e75e24163318f37f1bf2d14914ad13d77bcd27b8869c49e71d2be1accd580e",
-      "bytes": 2810193
+      "path": "releases/4f93f6ade449d67daeb49083/scripts.json",
+      "sha256": "ff076e050f5a1ead40067ffd5642ab80e507e072da6c9b9df5a75c53bf750885",
+      "bytes": 2819434
     },
     "regex": {
       "label": "角色卡正则规则",
