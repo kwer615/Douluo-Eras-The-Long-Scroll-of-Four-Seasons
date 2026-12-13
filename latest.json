@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 3,
+  "revision": "f10e8b7b3ee88321aa1149f6",
+  "history": {
+    "e571de9c205145744ed2aa0a": {
+      "scripts": {
+        "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+        "version": "3.0",
+        "path": "releases/e571de9c205145744ed2aa0a/scripts.json",
+        "sha256": "b836ad24389159c4de347b68d97ab4c98b82634326ed2f99d023911cbcb4d987",
+        "bytes": 2665852
+      },
+      "regex": {
+        "label": "角色卡正则规则",
+        "version": "3.0",
+        "path": "releases/e571de9c205145744ed2aa0a/regex.json",
+        "sha256": "7d534c72e9aa8a6bca71a353b754e3b64169ddb0ad1508768c8fba746195d168",
+        "bytes": 3420
+      },
+      "worldbook": {
+        "label": "主世界书（斗罗纪元·四时长卷 v3.0）",
+        "version": "3.0",
+        "path": "releases/e571de9c205145744ed2aa0a/worldbook.json",
+        "sha256": "88d6608d4521fde15694a4ccc9b6e1111801f388784d056006ed9071b2523ee3",
+        "bytes": 2481230
+      },
+      "preset": {
+        "label": "配套预设（k喵之神v3.0）",
+        "version": "3.0",
+        "path": "releases/e571de9c205145744ed2aa0a/preset.json",
+        "sha256": "7bbc20a2a6ca2f7eea1933436b17b5882ca8c90ba631f543f35addf3f393a6fc",
+        "bytes": 394785
+      },
+      "cardMeta": {
+        "label": "角色卡开场白与描述（按需勾选）",
+        "version": "3.0",
+        "path": "releases/e571de9c205145744ed2aa0a/card-meta.json",
+        "sha256": "54f5a881c160f6cd14c00a10714ba19dd20bfca1ecbb11b1404fcbae73bfc04a",
+        "bytes": 426523
+      }
+    }
+  },
+  "product": "斗罗纪元·四时长卷 v3.0",
+  "version": "3.0.1",
+  "releasedAt": "2026-12-13T05:00:35.036Z",
+  "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
+  "branch": "main",
+  "changelog": [
+    "调整状态栏副模型请求，兼容 DeepSeek 官方接口和 GGGateway 的聊天补全接口。",
+    "修复手机端古月娜面板白边、小人消失和屏幕可用高度变化后的定位。",
+    "校正剧情日期与跨条目衔接。剧情优先沿当前事件推进，保留玩家带来的变化。"
+  ],
+  "components": {
+    "scripts": {
+      "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+      "version": "3.0.1",
+      "path": "releases/f10e8b7b3ee88321aa1149f6/scripts.json",
+      "sha256": "4811d12776a89014d55cb3b093de6fde4a5dc3449c3bbe866d7a9207858241b4",
+      "bytes": 2771340
+    },
+    "regex": {
+      "label": "角色卡正则规则",
+      "version": "3.0.1",
+      "path": "releases/f10e8b7b3ee88321aa1149f6/regex.json",
+      "sha256": "4a5ee509c506a36cd361ef415da12b259879823837acd665e96959f4780b2708",
+      "bytes": 3422
+    },
+    "worldbook": {
+      "label": "主世界书（斗罗纪元·四时长卷 v3.0.1）",
+      "version": "3.0.1",
+      "path": "releases/f10e8b7b3ee88321aa1149f6/worldbook.json",
+      "sha256": "27d98e46f90c1f2d3dca8e33459a97a82902501b07193b0d2bc6b67e565ae190",
+      "bytes": 2484057
+    },
+    "preset": {
+      "label": "配套预设（k喵之神v3.0.1）",
+      "version": "3.0.1",
+      "path": "releases/f10e8b7b3ee88321aa1149f6/preset.json",
+      "sha256": "ca21142eb49f78af1f6b3d6591b6f7fc172825678bcb9e791f9813bb54c33dd5",
+      "bytes": 395297,
+      "promptDelta": {
+        "from": "e571de9c205145744ed2aa0a",
+        "rows": [
+          {
+            "identifier": "douluo_core_world",
+            "before": "ee4b962c89d2d922bf9137523d29a948ce37f9270d2c133bf987ead34ca030f1"
+          },
+          {
+            "identifier": "douluo_commit_contract",
+            "before": "9f86f9953eebcfbac0d67836735652b5241e84de23ee36fdb9a26f10e31b4331"
+          },
+          {
+            "identifier": "douluo_state_schema",
+            "before": "0bb8dad5cf0b287a303efcfe332a9c24cd7d7d8b5a689af38754748fcb24a345"
+          }
+        ]
+      }
+    },
+    "cardMeta": {
+      "label": "角色卡开场白与描述（按需勾选）",
+      "version": "3.0.1",
+      "path": "releases/f10e8b7b3ee88321aa1149f6/card-meta.json",
+      "sha256": "530b4594096ebd628513db860e80a5e4ca8deca7649e2a09c47c0d5f4dded5f6",
+      "bytes": 426527
+    }
+  }
+}

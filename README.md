@@ -2,13 +2,13 @@
 
 Douluo Eras · The Long Scroll of the Four Seasons
 
-当前版本 **v3.0**。这里是 v3.0 角色卡的更新源。
+当前版本 **v3.0.1**
 
-[下载 3.0 玩家包](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/Douluo-3.0.zip) · [一次性迁移说明](./MIGRATION.md) · [对比 2.9 的更新日志](./CHANGELOG.md)
+[角色卡 PNG](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/%E6%96%97%E7%BD%97%E7%BA%AA%E5%85%83%C2%B7%E5%9B%9B%E6%97%B6%E9%95%BF%E5%8D%B7%20v3.0.1.png) · [配套预设 JSON](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/k%E5%96%B5%E4%B9%8B%E7%A5%9Ev3.0.1.json) · [安装和迁移](./MIGRATION.md) · [更新日志](./CHANGELOG.md)
 
-压缩包里有角色卡 PNG、配套预设 JSON 和两份说明。首次安装或手动迁移后，后续改动由卡内更新功能获取。
+已安装支持本仓库热更新的公开版 3.0，可在状态栏直接更新。原有角色和预设名称保持不变。首次安装请分别下载上面的两个文件。
 
-从 2.9 或早期 3.0 升级，请先备份再按[迁移说明](./MIGRATION.md)手动换包一次。即使显示同样的版本号也需要迁移。
+从 2.9 或更早、无法识别本仓库的 3.0 升级，请先备份，再按迁移说明手动换卡一次。
 
 启用酒馆助手和卡内脚本后，打开卡会自动检查更新，停留在卡里也会定期检查。更新完成后按提示刷新一次。
 
@@ -18,6 +18,6 @@ Douluo Eras · The Long Scroll of the Four Seasons
 
 ## 本次更新
 
-- 更新四个时代与神界的剧情时间线、剧情触发及世界线分歧记录。
-- 调整状态栏增量更新、分项锁定、记忆检索、存档管理和移动端操作。
-- 本次为独立发行起点。旧版请先按迁移说明更新一次，之后恢复自动更新。
+- 调整状态栏副模型请求，兼容 DeepSeek 官方接口和 GGGateway 的聊天补全接口。
+- 修复手机端古月娜面板白边、小人消失和屏幕可用高度变化后的定位。
+- 校正剧情日期与跨条目衔接。剧情优先沿当前事件推进，保留玩家带来的变化。
