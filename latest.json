@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "b37fd2b6448b51bdf6377dce",
+  "revision": "5b6d2a212ea07fa26a7f9d39",
   "history": {
     "e571de9c205145744ed2aa0a": {
       "scripts": {
@@ -1534,15 +1534,101 @@
         "sha256": "111c4046751fc93087d7594e1300f76d2e3f47db146aed6e1459b8c3cff28935",
         "bytes": 426523
       }
+    },
+    "b37fd2b6448b51bdf6377dce": {
+      "scripts": {
+        "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+        "version": "3.1",
+        "path": "releases/b37fd2b6448b51bdf6377dce/scripts.json",
+        "sha256": "c9aee93a5f7ab38d6d46a7d44df193684d052f62e3f70d76b05953f2e6acc36e",
+        "bytes": 3154770
+      },
+      "regex": {
+        "label": "角色卡正则规则",
+        "version": "3.1",
+        "path": "releases/9b0da26eb7b83f8f9d66556d/regex.json",
+        "sha256": "0160950a6ff4c3f55bb95fe5c8ba742cab5c21833542009c7e3ea3e3a5eab42a",
+        "bytes": 3420
+      },
+      "worldbook": {
+        "label": "主世界书（斗罗纪元·四时长卷 v3.1）",
+        "version": "3.1",
+        "path": "releases/41169f7f7d2f21802cd573ea/worldbook.json",
+        "sha256": "9cb763328a3ec88c3ef940c506d3e9ab6f853aadd89c3858f82f28fc86abd9a7",
+        "bytes": 2954078
+      },
+      "preset": {
+        "label": "配套预设（k喵之神v3.1）",
+        "version": "3.1",
+        "path": "releases/b37fd2b6448b51bdf6377dce/preset.json",
+        "sha256": "1cb203b87c627a42ac0cd3ebdaa0ee3cf0bab595423140aabb302ffa37f74ad8",
+        "bytes": 382559,
+        "promptDelta": {
+          "from": "41169f7f7d2f21802cd573ea",
+          "rows": [
+            {
+              "identifier": "catgod_token_init",
+              "before": "287bb88148e703c6ffcbf7d129753209097c99b5f479fac91cd59267c929debe"
+            },
+            {
+              "identifier": "catgod_deepthink",
+              "before": "61ed7010120fc81df64131d0ab1f17bd64f82437c9dcf0e804d988aaae55b9b3"
+            },
+            {
+              "identifier": "douluo_part_face",
+              "before": "3411d011f7ff48b1fa596ef650401011924a162cbefa1302faee3b1abfc4a62b"
+            },
+            {
+              "identifier": "douluo_part_chest",
+              "before": "16d09b5b20ff6c6f6cbf01cd47c329d8dd3fe92d7e02ddc00f22ac5ce775d9bb"
+            },
+            {
+              "identifier": "douluo_part_hips",
+              "before": "f5094fc1cc6e76cba77d2e6049d7c28bc091fd68b17132fa2cddd0d3a129d0ac"
+            },
+            {
+              "identifier": "douluo_part_legs",
+              "before": "774e3278902ff7ef3af5b886f87920f1f6a9b632b557848572de82bff9913e72"
+            },
+            {
+              "identifier": "douluo_part_feet",
+              "before": "59add07da32d6efc92d6b7a12bb2f77850b3aa91c12f1f778af4f02c85dd4a0e"
+            },
+            {
+              "identifier": "douluo_commit_contract",
+              "before": "ed9cadd6aefc6232cea8f50727994e04242367296607388f3f54bfb50030a788"
+            },
+            {
+              "identifier": "douluo_post_history_cot",
+              "before": "4310acefd4b5dbb3b99a9b9ac63cc55efe30e8570296f7ab1f3a03abe42d782c"
+            },
+            {
+              "identifier": "douluo_part_contrast",
+              "before": "7472fe342aa6712b700c9b360cbfc9970042ab899b8bec76c85a23dde1ab19d5"
+            },
+            {
+              "identifier": "douluo_anti_horny",
+              "before": "c6c8a0fabbb2bba33b9e7d25600eae0ff51dffbe8da6a5893cabe92819fcadf5"
+            }
+          ]
+        }
+      },
+      "cardMeta": {
+        "label": "角色卡开场白与描述（按需勾选）",
+        "version": "3.1",
+        "path": "releases/9b0da26eb7b83f8f9d66556d/card-meta.json",
+        "sha256": "111c4046751fc93087d7594e1300f76d2e3f47db146aed6e1459b8c3cff28935",
+        "bytes": 426523
+      }
     }
   },
   "product": "斗罗纪元·四时长卷 v3.0",
   "version": "3.0.4",
-  "releasedAt": "2026-12-16T14:15:15.391Z",
+  "releasedAt": "2026-12-16T14:21:19.066Z",
   "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
   "branch": "main",
   "changelog": [
-    "部位特化恢复为开启哪项，每轮正文就写哪项。足踝侧重曲线、触感和动作变化，去掉点数和逐根描写。私密幽微沿用原有独立触发方式。",
+    "面容、胸腰、臀胯、双腿、足踝五项，开启哪项，每轮正文就写哪项。足踝侧重曲线、触感和动作变化，去掉点数和逐根描写。反差失守与私密幽微各自设置标签，沿用原有独立触发方式。",
     "同步 492 份人物资料，清理原著人物常驻档案中的固定魂力等级。修正沈熠、娜儿、珂珂和泰隆等人的资料，推定武魂单独标明。修正新生考核日程。回忆往事时优先查对应原文，正文优先注入当前人物外貌。减少历史复制和重复存盘，精简文风与部位预设。",
     "重构逐轮总结、重总结和记忆检索，减少重复提交和长存档的重复计算。",
     "切换回复或改写前文时，会核对来源，减少旧分支状态和总结串入。",
@@ -1573,8 +1659,8 @@
     "scripts": {
       "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
       "version": "3.1",
-      "path": "releases/b37fd2b6448b51bdf6377dce/scripts.json",
-      "sha256": "c9aee93a5f7ab38d6d46a7d44df193684d052f62e3f70d76b05953f2e6acc36e",
+      "path": "releases/5b6d2a212ea07fa26a7f9d39/scripts.json",
+      "sha256": "b6ebc338788700c11350c01510db7d733157d2be66542589597f9eef8e95511d",
       "bytes": 3154770
     },
     "regex": {
@@ -1594,55 +1680,31 @@
     "preset": {
       "label": "配套预设（k喵之神v3.1）",
       "version": "3.1",
-      "path": "releases/b37fd2b6448b51bdf6377dce/preset.json",
-      "sha256": "1cb203b87c627a42ac0cd3ebdaa0ee3cf0bab595423140aabb302ffa37f74ad8",
-      "bytes": 382559,
+      "path": "releases/5b6d2a212ea07fa26a7f9d39/preset.json",
+      "sha256": "ffff76106b8e77e7a2d85e7f50d26d438cd668f7e4bf43d33cada5c0eee8b191",
+      "bytes": 382538,
       "promptDelta": {
-        "from": "41169f7f7d2f21802cd573ea",
+        "from": "b37fd2b6448b51bdf6377dce",
         "rows": [
           {
             "identifier": "catgod_token_init",
-            "before": "287bb88148e703c6ffcbf7d129753209097c99b5f479fac91cd59267c929debe"
-          },
-          {
-            "identifier": "catgod_deepthink",
-            "before": "61ed7010120fc81df64131d0ab1f17bd64f82437c9dcf0e804d988aaae55b9b3"
-          },
-          {
-            "identifier": "douluo_part_face",
-            "before": "3411d011f7ff48b1fa596ef650401011924a162cbefa1302faee3b1abfc4a62b"
-          },
-          {
-            "identifier": "douluo_part_chest",
-            "before": "16d09b5b20ff6c6f6cbf01cd47c329d8dd3fe92d7e02ddc00f22ac5ce775d9bb"
-          },
-          {
-            "identifier": "douluo_part_hips",
-            "before": "f5094fc1cc6e76cba77d2e6049d7c28bc091fd68b17132fa2cddd0d3a129d0ac"
-          },
-          {
-            "identifier": "douluo_part_legs",
-            "before": "774e3278902ff7ef3af5b886f87920f1f6a9b632b557848572de82bff9913e72"
-          },
-          {
-            "identifier": "douluo_part_feet",
-            "before": "59add07da32d6efc92d6b7a12bb2f77850b3aa91c12f1f778af4f02c85dd4a0e"
+            "before": "e7649054709cde88d9d99641e980a1a365a5cf68dc9638442a8c784156ed0a13"
           },
           {
             "identifier": "douluo_commit_contract",
-            "before": "ed9cadd6aefc6232cea8f50727994e04242367296607388f3f54bfb50030a788"
+            "before": "c03d33f0416c02fbece3a4d6dcc7748fcd3a96c36b21e4acb4b06cf32fa744a5"
           },
           {
             "identifier": "douluo_post_history_cot",
-            "before": "4310acefd4b5dbb3b99a9b9ac63cc55efe30e8570296f7ab1f3a03abe42d782c"
+            "before": "c2cc58461df11a37efb8daabf186ca816d9f031f00501e859096913f2c39c1ee"
+          },
+          {
+            "identifier": "douluo_part_genitals",
+            "before": "ac4ca0fe4881520593634d59f232a466a54dc6281d38d4b73ebe9710c9b29ff4"
           },
           {
             "identifier": "douluo_part_contrast",
-            "before": "7472fe342aa6712b700c9b360cbfc9970042ab899b8bec76c85a23dde1ab19d5"
-          },
-          {
-            "identifier": "douluo_anti_horny",
-            "before": "c6c8a0fabbb2bba33b9e7d25600eae0ff51dffbe8da6a5893cabe92819fcadf5"
+            "before": "abd8f1b8e690926eec98ae018e75346e5fa48fa39659e5a57af6a800ca457d56"
           }
         ]
       }
