@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "a9e3ac70c7a946ffa937a824",
+  "revision": "61cfc4f637509e0f3dce859b",
   "history": {
     "e571de9c205145744ed2aa0a": {
       "scripts": {
@@ -1316,15 +1316,61 @@
         "sha256": "111c4046751fc93087d7594e1300f76d2e3f47db146aed6e1459b8c3cff28935",
         "bytes": 426523
       }
+    },
+    "a9e3ac70c7a946ffa937a824": {
+      "scripts": {
+        "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+        "version": "3.1",
+        "path": "releases/a9e3ac70c7a946ffa937a824/scripts.json",
+        "sha256": "af00b59f9a30077c7ccb662fa05b82de3a6e66ed8ba1bec6bdee8e870238cb17",
+        "bytes": 3268082
+      },
+      "regex": {
+        "label": "角色卡正则规则",
+        "version": "3.1",
+        "path": "releases/9b0da26eb7b83f8f9d66556d/regex.json",
+        "sha256": "0160950a6ff4c3f55bb95fe5c8ba742cab5c21833542009c7e3ea3e3a5eab42a",
+        "bytes": 3420
+      },
+      "worldbook": {
+        "label": "主世界书（斗罗纪元·四时长卷 v3.1）",
+        "version": "3.1",
+        "path": "releases/c354538ae34b9905d4b6680a/worldbook.json",
+        "sha256": "0a275329f4a0301c9f29850ae27f40029277df084402418ea6b441da60004f7b",
+        "bytes": 3057832
+      },
+      "preset": {
+        "label": "配套预设（k喵之神v3.1）",
+        "version": "3.1",
+        "path": "releases/9b0da26eb7b83f8f9d66556d/preset.json",
+        "sha256": "cc0d261585f7dcb8a8db6aa9aac8cd4da213da9065542a14783a82e9550a2077",
+        "bytes": 396179,
+        "promptDelta": {
+          "from": "301e7e7994498ad376e85d96",
+          "rows": [
+            {
+              "identifier": "douluo_state_schema",
+              "before": "e6b6f008789a1f693fd801014a367e5f07a62de757cc536db3143a94b18a197a"
+            }
+          ]
+        }
+      },
+      "cardMeta": {
+        "label": "角色卡开场白与描述（按需勾选）",
+        "version": "3.1",
+        "path": "releases/9b0da26eb7b83f8f9d66556d/card-meta.json",
+        "sha256": "111c4046751fc93087d7594e1300f76d2e3f47db146aed6e1459b8c3cff28935",
+        "bytes": 426523
+      }
     }
   },
   "product": "斗罗纪元·四时长卷 v3.0",
   "version": "3.0",
-  "releasedAt": "2026-12-15T11:48:22.725Z",
+  "releasedAt": "2026-12-16T13:53:17.784Z",
   "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
   "branch": "main",
   "changelog": [
-    "全量逐条复核并重写 492 份分纪元人物世界书条目，并同步更新状态栏默认人物外貌档案（478 份，补齐珂珂、张乐萱、唐震华等新增角色），按斗一 3D 动漫与斗二/斗三/斗四 2D 原著漫画补全并校正外貌描写，统一按人设规范补齐正文活话，保留原有触发词与存档兼容。",
+    "同步 492 份人物资料，清理原著人物常驻档案中的固定魂力等级。修正沈熠、娜儿、珂珂和泰隆等人的资料，推定武魂单独标明。修正新生考核日程。回忆往事时优先查对应原文，正文优先注入当前人物外貌。减少历史复制和重复存盘，精简文风与部位预设。",
     "重构逐轮总结、重总结和记忆检索，减少重复提交和长存档的重复计算。",
     "切换回复或改写前文时，会核对来源，减少旧分支状态和总结串入。",
     "重构剧情匹配和纪元切换，提前发生的事件可按正文匹配，保留手动开关。",
@@ -1354,9 +1400,9 @@
     "scripts": {
       "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
       "version": "3.1",
-      "path": "releases/a9e3ac70c7a946ffa937a824/scripts.json",
-      "sha256": "af00b59f9a30077c7ccb662fa05b82de3a6e66ed8ba1bec6bdee8e870238cb17",
-      "bytes": 3268082
+      "path": "releases/61cfc4f637509e0f3dce859b/scripts.json",
+      "sha256": "7bd543fb56da233993688f1031e149c1e6498b3dccffba75f3c60efb119910b4",
+      "bytes": 3155049
     },
     "regex": {
       "label": "角色卡正则规则",
@@ -1368,22 +1414,62 @@
     "worldbook": {
       "label": "主世界书（斗罗纪元·四时长卷 v3.1）",
       "version": "3.1",
-      "path": "releases/c354538ae34b9905d4b6680a/worldbook.json",
-      "sha256": "0a275329f4a0301c9f29850ae27f40029277df084402418ea6b441da60004f7b",
-      "bytes": 3057832
+      "path": "releases/61cfc4f637509e0f3dce859b/worldbook.json",
+      "sha256": "cde90196d9c92095798104dd56168206be1ded258d156479bc355b8fcfaf4dbd",
+      "bytes": 2954813
     },
     "preset": {
       "label": "配套预设（k喵之神v3.1）",
       "version": "3.1",
-      "path": "releases/9b0da26eb7b83f8f9d66556d/preset.json",
-      "sha256": "cc0d261585f7dcb8a8db6aa9aac8cd4da213da9065542a14783a82e9550a2077",
-      "bytes": 396179,
+      "path": "releases/61cfc4f637509e0f3dce859b/preset.json",
+      "sha256": "140d28891fcb2c02a5a55e68c76462cfb7fd21007174de4e09061e1e0270a2e6",
+      "bytes": 379574,
       "promptDelta": {
-        "from": "301e7e7994498ad376e85d96",
+        "from": "a9e3ac70c7a946ffa937a824",
         "rows": [
           {
-            "identifier": "douluo_state_schema",
-            "before": "e6b6f008789a1f693fd801014a367e5f07a62de757cc536db3143a94b18a197a"
+            "identifier": "catgod_deepthink",
+            "before": "8db73a67bc2df106227eaf6997ed599a5a0844df88c63c4d152780608bccbbd8"
+          },
+          {
+            "identifier": "douluo_era_style",
+            "before": "f5fbe2142e746cd8581ad07ebc38742bfefb4226c26910ebf9f36389f227f966"
+          },
+          {
+            "identifier": "douluo_rationality_check",
+            "before": "0df00e47ffda36fd8db0f4aab69abc1d9f4cd386a1e93c7a4a782855c7320241"
+          },
+          {
+            "identifier": "douluo_prose_and_bubble",
+            "before": "46074a31022cb71a8dae7cfa46ea51ed04ee4ce61192bbe396cf166bdbde368d"
+          },
+          {
+            "identifier": "douluo_part_face",
+            "before": "09b580841e91730fe2ddc373be4d811aa54cef6e678e63603f604f0b069e8214"
+          },
+          {
+            "identifier": "douluo_part_chest",
+            "before": "2a9ed17ce208f99199e418897c8f1e502a3be26eb141eff01599c7ea9871f555"
+          },
+          {
+            "identifier": "douluo_part_hips",
+            "before": "ad696a285b7998e7fb2b0e6ff8a78cca0e0a4d9887e3a4fd8748cdfaa2e7f4ed"
+          },
+          {
+            "identifier": "douluo_part_legs",
+            "before": "22035825fde739cbaf7aa926e7c1f27327a3abd294d08c1b7e3997336649fcfa"
+          },
+          {
+            "identifier": "douluo_part_feet",
+            "before": "771ca38f9c58c3d2487acb1556c3f0c48cece93996ffd51983306c33c83feb52"
+          },
+          {
+            "identifier": "douluo_commit_contract",
+            "before": "b4269f7154556a7a66c8f738ba88d30c37386482ede892802c727e290ef79433"
+          },
+          {
+            "identifier": "douluo_post_history_cot",
+            "before": "e5efcc9f24cd4be645ebf4d2802219abd7747549966547df28997c67c9e1636a"
           }
         ]
       }
