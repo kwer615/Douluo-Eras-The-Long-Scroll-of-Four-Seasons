@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "revision": "1d20460b3f74df29ce7cc358",
+  "history": {},
+  "product": "四时长卷 · 3.2 起",
+  "version": "3.2",
+  "releasedAt": "2026-12-26T11:55:54.085Z",
+  "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
+  "branch": "main",
+  "changelog": [
+    "3.2 以下已停止 Git 更新。请重新导入 3.2 角色卡和配套预设，导入卡内世界书并开新档。",
+    "柏宝绘插图按正文顺序保留，流式显示时隐藏绘图指令。",
+    "场景标牌合为一条正则，按天气和时段变换样式。",
+    "关闭气泡后仍能点选行动。上一轮的备选项不带入下一轮。"
+  ],
+  "components": {
+    "scripts": {
+      "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+      "version": "3.2",
+      "path": "releases/1d20460b3f74df29ce7cc358/scripts.json",
+      "sha256": "7534ed08a8fa756521e435b88799dc1dc9eabb3e6cc87ea06d34093800d8c09e",
+      "bytes": 3161841
+    },
+    "regex": {
+      "label": "角色卡正则规则",
+      "version": "3.2",
+      "path": "releases/1d20460b3f74df29ce7cc358/regex.json",
+      "sha256": "1fa4132cf03016ea69453a8272e040f5b9cce11a7a3eafa7cf734758567f4e0f",
+      "bytes": 3420
+    },
+    "worldbook": {
+      "label": "主世界书（斗罗纪元·四时长卷 v3.2）",
+      "version": "3.2",
+      "path": "releases/1d20460b3f74df29ce7cc358/worldbook.json",
+      "sha256": "b4cee24add7f358a129bdc9d632eb706f2d7fb8c0d5398a07be85893c2c6eeaf",
+      "bytes": 2997916
+    },
+    "preset": {
+      "label": "配套预设（k喵喵喵喵 v3.2）",
+      "version": "3.2",
+      "path": "releases/1d20460b3f74df29ce7cc358/preset.json",
+      "sha256": "1e6c7106b45a5443c826373f4a3e99b8c8754b36d4ccc536627fafeaf1f1ca21",
+      "bytes": 568029
+    },
+    "cardMeta": {
+      "label": "角色卡开场白与描述（按需勾选）",
+      "version": "3.2",
+      "path": "releases/1d20460b3f74df29ce7cc358/card-meta.json",
+      "sha256": "10865b8a41291843e8e5100744817ddc4fcedf0914f3d92987ff08d8730ea4f6",
+      "bytes": 426523
+    }
+  },
+  "releaseVersion": "3.2"
+}
