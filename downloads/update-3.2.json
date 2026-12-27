@@ -1,0 +1,17 @@
+{
+  "type": "script",
+  "enabled": false,
+  "name": "四时长卷 · 旧版更新入口",
+  "id": "4bfa3a29-ccab-4ca1-94f6-79ca305eff43",
+  "info": "在酒馆助手的全局脚本库导入并启用。打开旧版斗罗卡，点输入框上方或扩展菜单里的「斗罗卡更新」。仅打开卡片自带的更新窗口，更新完成后可停用或删除此脚本。",
+  "content": "(function attach(){\n    const host=[window.top,window.parent,window].find(w=>{\n        try{return !!w?.SillyTavern?.getContext&&!!w.document?.body;}catch{return false;}\n    });\n    if(!host)return;\n    const label='斗罗卡更新';\n    const context=()=>host.SillyTavern.getContext();\n    const active=()=>{\n        const ctx=context(),data=ctx?.characters?.[ctx.characterId]?.data;\n        return ctx?.groupId==null&&data?.extensions?.story_card_module==='four-seasons/3.2'&&\n            /^3\\.2(?:\\.[0-4])?$/u.test(data.character_version||'')&&!host.DouluoHotUpdateV3?.hasUpdateEntry;\n    };\n    const open=()=>{\n        if(!active())return sync();\n        const api=host.DouluoHotUpdateV3;\n        if(typeof api?.openModal==='function')return api.openModal();\n        host.toastr?.warning('请启用本卡的「斗罗纪元·全功能运行时引擎」，刷新后再试。');\n    };\n    const doc=host.document,menu=doc.createElement('div');\n    menu.className='list-group-item flex-container flexGap5 interactable';\n    menu.setAttribute('role','button');menu.tabIndex=0;\n    menu.textContent=label;\n    menu.onclick=open;\n    menu.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();open();}};\n    const native=typeof eventOn==='function'&&typeof getButtonEvent==='function'&&typeof replaceScriptButtons==='function';\n    const handle=native&&eventOn(getButtonEvent(label),open);\n    function sync(){\n        const show=active();\n        if(native)replaceScriptButtons(show?[{name:label,visible:true}]:[]);\n        if(!show)menu.remove();\n        else if(!menu.isConnected)doc.getElementById('extensionsMenu')?.append(menu);\n    }\n    const ctx=context(),bus=ctx?.eventSource,event=ctx?.eventTypes?.CHAT_CHANGED;\n    if(event)bus?.on?.(event,sync);\n    window.addEventListener('pagehide',()=>{\n        menu.remove();\n        if(event)bus?.removeListener?.(event,sync);\n        handle?.stop?.();\n    },{once:true});\n    sync();\n})();",
+  "button": {
+    "enabled": true,
+    "buttons": []
+  },
+  "data": {},
+  "export_with": {
+    "data": false,
+    "button": true
+  }
+}
