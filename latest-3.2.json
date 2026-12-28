@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "c24afcdd6d8d36b0c6c83bda",
+  "revision": "1c002f0afa0575221db3afd9",
   "history": {
     "1d20460b3f74df29ce7cc358": {
       "scripts": {
@@ -318,55 +318,92 @@
         "sha256": "bf6b67de6dfc56fd979b8c1de947bcd311c5b991912da77c451f278e0f25c856",
         "bytes": 418560
       }
+    },
+    "c24afcdd6d8d36b0c6c83bda": {
+      "scripts": {
+        "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+        "version": "3.2.8",
+        "path": "releases/c24afcdd6d8d36b0c6c83bda/scripts.json",
+        "sha256": "d58cdf2daa136000d8e1a6c4b4376ab4161da38fb728fc20ba7e3f1b5465fcb3",
+        "bytes": 814107
+      },
+      "regex": {
+        "label": "角色卡正则规则",
+        "version": "3.2.8",
+        "path": "releases/c24afcdd6d8d36b0c6c83bda/regex.json",
+        "sha256": "278b4109caefadb2b93739ab7941c7996ef129928808aa81dea059a16a57645e",
+        "bytes": 3422
+      },
+      "worldbook": {
+        "label": "主世界书（斗罗纪元·四时长卷 v3.2.8）",
+        "version": "3.2.8",
+        "path": "releases/c24afcdd6d8d36b0c6c83bda/worldbook.json",
+        "sha256": "c4ecc4a31a8210b2586c3dac727ee61755eb8c281797c36fabdcbd977272b17f",
+        "bytes": 2997920
+      },
+      "preset": {
+        "label": "配套预设（k喵喵喵喵 v3.2.8）",
+        "version": "3.2.8",
+        "path": "releases/c24afcdd6d8d36b0c6c83bda/preset.json",
+        "sha256": "2a2cd13a429de88935ec6d0e3eb0c2bca9642800ab8c80a4d53e0425eec24c41",
+        "bytes": 564860
+      },
+      "cardMeta": {
+        "label": "角色卡开场白与描述（按需勾选）",
+        "version": "3.2.8",
+        "path": "releases/c24afcdd6d8d36b0c6c83bda/card-meta.json",
+        "sha256": "155586c1b073ecf46572f0fb8eb69345529ae764d4ae9794141defac5ff01fc1",
+        "bytes": 418560
+      }
     }
   },
   "product": "四时长卷 · 3.2 起",
-  "version": "3.2.8",
-  "releasedAt": "2026-12-27T17:57:10.202Z",
+  "version": "3.2.9",
+  "releasedAt": "2026-12-28T09:00:16.030Z",
   "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
   "branch": "main",
   "changelog": [
-    "修复跨天时退回旧剧情、重复跳日和注入无关章节的问题。",
-    "区分已结束的活动、免除的安排和正在发生的事。结尾感叹或追问结果时，保留前面已经发生的动作。",
-    "实际走过多场剧情时仍按顺序连读。已确认结束的场次不再补回。",
-    "请先更新书页之间到 1.0.6 或更高版本并刷新。角色卡、世界书和配套预设同步到 3.2.8，保留个人开关。"
+    "修复上一场还没写完就跳到下一章的问题。下一楼优先接着正文已写到的地方，预告和计划不算完成。",
+    "重抽、删楼和切换分支时跟随保留的回复恢复进度。讲述原著时不推进本局。",
+    "整章模式补齐连续场次间的衔接章节，片段模式按场取材。缺章时显示提示，不拿邻章顶替。",
+    "请先更新书页之间到 1.0.6 或更高版本并刷新。角色卡、世界书和配套预设同步到 3.2.9，保留个人开关。"
   ],
   "components": {
     "scripts": {
       "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
-      "version": "3.2.8",
-      "path": "releases/c24afcdd6d8d36b0c6c83bda/scripts.json",
-      "sha256": "d58cdf2daa136000d8e1a6c4b4376ab4161da38fb728fc20ba7e3f1b5465fcb3",
-      "bytes": 814107
+      "version": "3.2.9",
+      "path": "releases/1c002f0afa0575221db3afd9/scripts.json",
+      "sha256": "d3a12587c7d6cb1f6d8329cde89a09312c9efc133f407877059efdc9c99ca5f8",
+      "bytes": 821987
     },
     "regex": {
       "label": "角色卡正则规则",
-      "version": "3.2.8",
-      "path": "releases/c24afcdd6d8d36b0c6c83bda/regex.json",
-      "sha256": "278b4109caefadb2b93739ab7941c7996ef129928808aa81dea059a16a57645e",
+      "version": "3.2.9",
+      "path": "releases/1c002f0afa0575221db3afd9/regex.json",
+      "sha256": "1383bc313bc9b736ad1b0842ad2fffbe42afa22446367d0a2dc743679330fd91",
       "bytes": 3422
     },
     "worldbook": {
-      "label": "主世界书（斗罗纪元·四时长卷 v3.2.8）",
-      "version": "3.2.8",
-      "path": "releases/c24afcdd6d8d36b0c6c83bda/worldbook.json",
-      "sha256": "c4ecc4a31a8210b2586c3dac727ee61755eb8c281797c36fabdcbd977272b17f",
+      "label": "主世界书（斗罗纪元·四时长卷 v3.2.9）",
+      "version": "3.2.9",
+      "path": "releases/1c002f0afa0575221db3afd9/worldbook.json",
+      "sha256": "c277d31d36dda6014cc4d56a827f2d133089b417a9bd3faa9cc1b686d9a878eb",
       "bytes": 2997920
     },
     "preset": {
-      "label": "配套预设（k喵喵喵喵 v3.2.8）",
-      "version": "3.2.8",
-      "path": "releases/c24afcdd6d8d36b0c6c83bda/preset.json",
-      "sha256": "2a2cd13a429de88935ec6d0e3eb0c2bca9642800ab8c80a4d53e0425eec24c41",
+      "label": "配套预设（k喵喵喵喵 v3.2.9）",
+      "version": "3.2.9",
+      "path": "releases/1c002f0afa0575221db3afd9/preset.json",
+      "sha256": "b5deff28b18ab1271b4e058486924e523090b3ba705e47dd272aa80152f27253",
       "bytes": 564860
     },
     "cardMeta": {
       "label": "角色卡开场白与描述（按需勾选）",
-      "version": "3.2.8",
-      "path": "releases/c24afcdd6d8d36b0c6c83bda/card-meta.json",
-      "sha256": "155586c1b073ecf46572f0fb8eb69345529ae764d4ae9794141defac5ff01fc1",
+      "version": "3.2.9",
+      "path": "releases/1c002f0afa0575221db3afd9/card-meta.json",
+      "sha256": "6ea6cb752bff9e927a0201b8ba59638503fea9b91edcf18a41c28d953a12c85c",
       "bytes": 418560
     }
   },
-  "releaseVersion": "3.2.8"
+  "releaseVersion": "3.2.9"
 }
