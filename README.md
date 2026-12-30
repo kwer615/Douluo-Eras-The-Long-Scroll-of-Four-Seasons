@@ -2,11 +2,19 @@
 
 [下载角色卡 PNG](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/%E6%96%97%E7%BD%97%E7%BA%AA%E5%85%83%C2%B7%E5%9B%9B%E6%97%B6%E9%95%BF%E5%8D%B7%20v3.2.14.png) · [下载配套预设 JSON](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/k%E5%96%B5%E5%96%B5%E5%96%B5%E5%96%B5%20v3.2.14.json) · [旧版更新入口](https://raw.githubusercontent.com/kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons/main/downloads/update-3.2.json) · [安装与更新教程](./MIGRATION.md) · [更新日志](./CHANGELOG.md)
 
+**正在玩 3.2.14**　这次为同版本热补丁。先在酒馆扩展管理里更新书页之间并刷新，再打开斗罗卡，点「检查更新」，更新卡内脚本后刷新。两边的版本号都不变，不用重开存档。
+
 **正在玩 3.2.5～3.2.13**　先在酒馆更新书页之间到 1.0.8 或更高版本并刷新页面，再打开斗罗卡，点「检查更新」。保留原档。
 
 **正在玩 3.2～3.2.4**　可以保留原档，直接升到 3.2.14。先将书页之间更新到 1.0.8 或更高版本，再把上方的「旧版更新入口」导入酒馆助手的全局脚本库、手动启用。打开原卡，点击「斗罗卡更新」。[分步教程](./MIGRATION.md)
 
 **初次安装或使用 3.2 之前的版本**　导入新版预设、角色卡和卡内世界书，开新档。无需安装旧版更新入口。
+
+## 升级后又导入旧卡
+
+如果「检查更新」中显示的本地脚本版本高于实际导入的卡，可以下载[核对本地版本脚本](./downloads/FourSeasons-version-check.json)，导入酒馆助手的全局脚本库并启用。打开旧卡，点「核对本地版本」。确认后只备份并移除这张卡的过期更新记录。刷新酒馆，重新检查更新，随后可停用该脚本。
+
+只看到远端版本较高属于正常提示。正常升级不需要这个脚本，请勿清除浏览器的站点数据。
 
 ## 这次更新
 

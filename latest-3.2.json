@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "e3102ddd3f2ca04dcbdbee8d",
+  "revision": "7ccf7b58b9f37b52ce3ebb4f",
   "history": {
     "1d20460b3f74df29ce7cc358": {
       "scripts": {
@@ -818,14 +818,64 @@
         "sha256": "4fbc68a4b989bb2c8c8ab631e28d84e1765162d462574504b9f9874512f8e8e0",
         "bytes": 419221
       }
+    },
+    "e3102ddd3f2ca04dcbdbee8d": {
+      "scripts": {
+        "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+        "version": "3.2.14",
+        "path": "releases/e3102ddd3f2ca04dcbdbee8d/scripts.json",
+        "sha256": "e0ca628847a5943f757ca923950c1699990394300a59903884f45f61853a3733",
+        "bytes": 2875309
+      },
+      "regex": {
+        "label": "角色卡正则规则",
+        "version": "3.2.14",
+        "path": "releases/e3102ddd3f2ca04dcbdbee8d/regex.json",
+        "sha256": "1c10d8372dea5584828e8c9f76ad13cf6b2ec7164a33cb145fb6914d1c7d7e07",
+        "bytes": 3423
+      },
+      "worldbook": {
+        "label": "主世界书（斗罗纪元·四时长卷 v3.2.14）",
+        "version": "3.2.14",
+        "path": "releases/e3102ddd3f2ca04dcbdbee8d/worldbook.json",
+        "sha256": "ff5aed4d900a9f7e4fa3108352f5d65b813e609e32a6fc6be02b8b04724f47ad",
+        "bytes": 3026713
+      },
+      "preset": {
+        "label": "配套预设（k喵喵喵喵 v3.2.14）",
+        "version": "3.2.14",
+        "path": "releases/e3102ddd3f2ca04dcbdbee8d/preset.json",
+        "sha256": "5945b18958dafe416d566c52d165cdc75b801c847c3dad2da3baee05b05a2a11",
+        "bytes": 569815,
+        "promptDelta": {
+          "from": "c1673bbe15af302fc0296236",
+          "rows": [],
+          "retired": [],
+          "callbacks": {},
+          "origins": {
+            "b82b079a28c3c6e24d32d31ede655d9e1bc9402288e553fe6b067977aedda035": "d49300494b06bf9c1fbab695"
+          },
+          "originRows": [
+            "letter_stream"
+          ]
+        }
+      },
+      "cardMeta": {
+        "label": "角色卡开场白与描述（按需勾选）",
+        "version": "3.2.14",
+        "path": "releases/e3102ddd3f2ca04dcbdbee8d/card-meta.json",
+        "sha256": "118ca9af98f80452c5e2055ed734439b6257fa474f85126dee2d78ead8729f01",
+        "bytes": 419221
+      }
     }
   },
   "product": "四时长卷 · 3.2 起",
   "version": "3.2.14",
-  "releasedAt": "2026-12-30T12:36:39.155Z",
+  "releasedAt": "2026-12-30T13:55:10.478Z",
   "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
   "branch": "main",
   "changelog": [
+    "同版本热补丁。修复重新导入旧卡时，检查更新沿用新版记录的问题。已在用 3.2.14 的玩家请先更新书页之间并刷新，再更新卡内脚本。",
     "「时代与性转」新增玉小刚、唐昊、唐啸、戴华斌、帝天、轩梓文、云冥、许晓语和依子尘。跨时代登场的人物补齐了各自的档案。",
     "书页之间更新到 1.0.8 后，召回会结合上文和本轮行动判断场次。没写完的剧情继续读，跨场补上中间章节，没定位到时按时间线补读附近原著。",
     "补齐九人的气泡头像和立绘。使用舞台的玩家请在扩展管理中将导演引擎更新至 1.1.1。",
@@ -835,9 +885,9 @@
     "scripts": {
       "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
       "version": "3.2.14",
-      "path": "releases/e3102ddd3f2ca04dcbdbee8d/scripts.json",
-      "sha256": "e0ca628847a5943f757ca923950c1699990394300a59903884f45f61853a3733",
-      "bytes": 2875309
+      "path": "releases/7ccf7b58b9f37b52ce3ebb4f/scripts.json",
+      "sha256": "3b124857e6d78c8623b33aa598ade50fb913e9b80a7dd8181efe276031d9b556",
+      "bytes": 2877015
     },
     "regex": {
       "label": "角色卡正则规则",
