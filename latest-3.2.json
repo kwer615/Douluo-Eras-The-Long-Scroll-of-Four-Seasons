@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "d49300494b06bf9c1fbab695",
+  "revision": "c1673bbe15af302fc0296236",
   "history": {
     "1d20460b3f74df29ce7cc358": {
       "scripts": {
@@ -466,55 +466,370 @@
         "sha256": "9a651d460bcb57af62b37ee7e80de6ddad6521f86e570cb4b8c251391a3d447b",
         "bytes": 418562
       }
+    },
+    "d49300494b06bf9c1fbab695": {
+      "scripts": {
+        "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+        "version": "3.2.12",
+        "path": "releases/d49300494b06bf9c1fbab695/scripts.json",
+        "sha256": "2cd1252d8c337d32bb04ce8375f42e86d05272cf4160fdc606da1281f9ad7d09",
+        "bytes": 829877
+      },
+      "regex": {
+        "label": "角色卡正则规则",
+        "version": "3.2.12",
+        "path": "releases/d49300494b06bf9c1fbab695/regex.json",
+        "sha256": "ce1c1d1ec3c4c5abe1cdc3fe9879f46fc946883cd25ccc5cfec54b751c6787d8",
+        "bytes": 3423
+      },
+      "worldbook": {
+        "label": "主世界书（斗罗纪元·四时长卷 v3.2.12）",
+        "version": "3.2.12",
+        "path": "releases/d49300494b06bf9c1fbab695/worldbook.json",
+        "sha256": "4204a9059890e15225afce0791ace35e841f60657e5f5607b69593b352bdb486",
+        "bytes": 2997922
+      },
+      "preset": {
+        "label": "配套预设（k喵喵喵喵 v3.2.12）",
+        "version": "3.2.12",
+        "path": "releases/d49300494b06bf9c1fbab695/preset.json",
+        "sha256": "925ab55c235c980fbfac8798128499e584436fbbe89a9b25f1e59fa5b8baef50",
+        "bytes": 564863
+      },
+      "cardMeta": {
+        "label": "角色卡开场白与描述（按需勾选）",
+        "version": "3.2.12",
+        "path": "releases/d49300494b06bf9c1fbab695/card-meta.json",
+        "sha256": "b58de64a6105ecbc3b9bc9de4b1212d5c2d5fa85b4c8cc255d9e679a622a7d06",
+        "bytes": 419221
+      }
     }
   },
   "product": "四时长卷 · 3.2 起",
-  "version": "3.2.12",
-  "releasedAt": "2026-12-28T15:00:55.334Z",
+  "version": "3.2.13",
+  "releasedAt": "2026-12-30T10:40:07.693Z",
   "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
   "branch": "main",
   "changelog": [
-    "在输入框上方新增「时代与性转」，合并时代选择和性转设置，移除魔法棒里的性转入口。窄屏舞台会另起一行显示快捷按钮。",
-    "四个时代的 18 组人物可以一起设置。唐舞麟与唐乐共用开关，修改其他时代的人物不会切换当前剧情。",
-    "开局页和快捷面板同步选择时代，保留已填写的身份。切换保存失败时恢复原来的世界书开关。",
-    "角色卡、世界书和配套预设同步至 3.2.12。预设内容不变，3.2 系列可以继续使用原档。"
+    "配套预设重写九种文风，主文风改为单选，笔法仍可多选。文风适应移到笔法分组，保留自定义文风。",
+    "调整人称、玩家输入处理、人物对白和心理描写，细化动作衔接、分段、字数与行动选项。",
+    "同步更新预设里的执笔台和工具通道脚本。热更新时请勾选配套预设，以前同时开启多种文风的玩家请在执笔台重新选一种。",
+    "角色卡、世界书和配套预设同步至 3.2.13。3.2 系列可以继续使用原档。"
   ],
   "components": {
     "scripts": {
       "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
-      "version": "3.2.12",
-      "path": "releases/d49300494b06bf9c1fbab695/scripts.json",
-      "sha256": "2cd1252d8c337d32bb04ce8375f42e86d05272cf4160fdc606da1281f9ad7d09",
-      "bytes": 829877
+      "version": "3.2.13",
+      "path": "releases/c1673bbe15af302fc0296236/scripts.json",
+      "sha256": "64554e1a4eeed4421900aac26bc834552c9a95b97949e82b8bf4a255810aeda7",
+      "bytes": 866373
     },
     "regex": {
       "label": "角色卡正则规则",
-      "version": "3.2.12",
-      "path": "releases/d49300494b06bf9c1fbab695/regex.json",
-      "sha256": "ce1c1d1ec3c4c5abe1cdc3fe9879f46fc946883cd25ccc5cfec54b751c6787d8",
+      "version": "3.2.13",
+      "path": "releases/c1673bbe15af302fc0296236/regex.json",
+      "sha256": "e73df1e6131ee0dbb78cd1a37aa214fa0d6aff160a21c40e97e98c9f671a6669",
       "bytes": 3423
     },
     "worldbook": {
-      "label": "主世界书（斗罗纪元·四时长卷 v3.2.12）",
-      "version": "3.2.12",
-      "path": "releases/d49300494b06bf9c1fbab695/worldbook.json",
-      "sha256": "4204a9059890e15225afce0791ace35e841f60657e5f5607b69593b352bdb486",
+      "label": "主世界书（斗罗纪元·四时长卷 v3.2.13）",
+      "version": "3.2.13",
+      "path": "releases/c1673bbe15af302fc0296236/worldbook.json",
+      "sha256": "fe3ed9d0ad99baa7bdb43507329646aced554c4039942ad1cbeec2d2431498f7",
       "bytes": 2997922
     },
     "preset": {
-      "label": "配套预设（k喵喵喵喵 v3.2.12）",
-      "version": "3.2.12",
-      "path": "releases/d49300494b06bf9c1fbab695/preset.json",
-      "sha256": "925ab55c235c980fbfac8798128499e584436fbbe89a9b25f1e59fa5b8baef50",
-      "bytes": 564863
+      "label": "配套预设（k喵喵喵喵 v3.2.13）",
+      "version": "3.2.13",
+      "path": "releases/c1673bbe15af302fc0296236/preset.json",
+      "sha256": "621755d4ed2534b3f358be5254021abb2d13fd7a96b05630d20f822fcb4e6b27",
+      "bytes": 569815,
+      "promptDelta": {
+        "from": "d49300494b06bf9c1fbab695",
+        "rows": [
+          {
+            "identifier": "main",
+            "before": "115b48a9ec8d0d6ff706d558b603aec06f5ed6a1311facab19755eb89d1b2bf9"
+          },
+          {
+            "identifier": "letter_ground",
+            "before": "86982a0f59d4396ac4f27b044276aa87529a18f5f5f42fe155bd9b0f43c26a33"
+          },
+          {
+            "identifier": "letter_sample",
+            "before": "afa34fbb7db0dadb42eff11ef81b7be4d9ffea8d8cea45d00f9a6c133fe4ac06"
+          },
+          {
+            "identifier": "letter_modern",
+            "before": "615c5d40cc1c6fa06efa2526b1b184571239ccd6a520aa9c5a14b9c2006bc403"
+          },
+          {
+            "identifier": "letter_light",
+            "before": "f02e4afc6cd8677f9b3fd286caae9e11b56a9ac319cfc866a0dbadedec36c48b"
+          },
+          {
+            "identifier": "letter_serial",
+            "before": "8c62b356701dfb8ff395a85c26264c5cb8d07bd153d79b4ca8ded7cfe5856de1"
+          },
+          {
+            "identifier": "letter_classic",
+            "before": "0e325c3ded9fe73b15507b501ba8c9f34f3d4418b2ba00464eaca2e42b8963bd"
+          },
+          {
+            "identifier": "letter_epic",
+            "before": "1ce35416e44b0626f988f98420b29153af41be08091f190a8328b301b70f3a0c"
+          },
+          {
+            "identifier": "letter_hard",
+            "before": "853577720297e3ed7cd10685be9369b13cf313ec97ed51f403c7303ff7882144"
+          },
+          {
+            "identifier": "letter_romantic",
+            "before": "a3170fd110ad85c4424b9d35a1362ce5bd0c2f3da0a737182d13b8c853aa8190"
+          },
+          {
+            "identifier": "letter_noir",
+            "before": "002cad6a69cc85339ca22c42d658eba3a3a5420758f3b90f1364f880bb713197"
+          },
+          {
+            "identifier": "letter_absurd",
+            "before": "75907ad42b6419ee2fbb75fc412c0af1639df6cfd0bec14651bd7293bedb6b15"
+          },
+          {
+            "identifier": "letter_adapt",
+            "before": "114f44acf5255d47b89eb4b7b6338d8d6373ff99b9f4cfa0d0ac78f7f376dba0"
+          },
+          {
+            "identifier": "letter_detail",
+            "before": "6f42d426fb52420a3e143d125ddb09fcef7425beae8f29d7d30f893459348d2d"
+          },
+          {
+            "identifier": "letter_near",
+            "before": "a61bd7024c1c73c70b292801660bf76a52ed29c6225d577cfc57ecbcdf2af137"
+          },
+          {
+            "identifier": "letter_senses",
+            "before": "1ec58714dd24bd634cee8d130aa5c6508f2409408e4958494447aff9f6cd8636"
+          },
+          {
+            "identifier": "letter_ordinary",
+            "before": "b96f6653ff70d6dda80e13ae45b3a58649e2b6b0bcb70d05e88c919409ae53f2"
+          },
+          {
+            "identifier": "letter_tender",
+            "before": "d29b66b63bf6c2c8c91d58c648de600311e2f16cae3bcf3009d1ffa32c6098e2"
+          },
+          {
+            "identifier": "letter_rest",
+            "before": "7502e74d602a65797f37d05b17d8be95313bfcbaa36e5aaddb40a632ba1db7d3"
+          },
+          {
+            "identifier": "letter_camera",
+            "before": "f28d1f8559fab26e63aa23b763a872f89d30d73aa90e55f12db6de3d5d9c3b59"
+          },
+          {
+            "identifier": "letter_setting",
+            "before": "6e0f58b9ceb4a71cf4b7551be5449febe4e596c95bfb693f76fa60c7c91ee6ef"
+          },
+          {
+            "identifier": "letter_wit",
+            "before": "2a6ccc20d1fef96054d6b9f11bb65fbd4fc8e22ca14560a87eb7cc4037a64628"
+          },
+          {
+            "identifier": "letter_paragraph",
+            "before": "b8e86d6a72812bb300e56d994166ab4c1403d57239c098e1a55c516b1f44bed0"
+          },
+          {
+            "identifier": "letter_language",
+            "before": "be890079db9cd930f2fe8213b696064ae5f5356f6d80c95a1ce9653a849b3b42"
+          },
+          {
+            "identifier": "letter_plot",
+            "before": "e00cc894e0cd265de45023f63211f2198fb8ea6629d0d6c88c7e03944fbc33aa"
+          },
+          {
+            "identifier": "letter_bans",
+            "before": "c4dfcdf67022b39bcb15c6b5d297689f4c3ee27b37c5a48854f3217fec2227b8"
+          },
+          {
+            "identifier": "letter_second",
+            "before": "3fbb5dd88eaa871ab28179ec8bdde66b70e99e1c4ddb4572297059d20035c5fd"
+          },
+          {
+            "identifier": "letter_first",
+            "before": "8744914915bfd8b802a26743d247809acd81fced7af57373589942b5bcd9be63"
+          },
+          {
+            "identifier": "letter_third",
+            "before": "fe29f2647a55912b9ba21081fe3c3ae70b50c18ce4ac696ddac6c9204c8b93d7"
+          },
+          {
+            "identifier": "letter_polish",
+            "before": "9e0f31d79bdfb83a7abe87c7f69691ff3c96e167aee0b5d9342a94fcdcbebd6d"
+          },
+          {
+            "identifier": "letter_expand",
+            "before": "f1c04dd346cdab96684da75255033f179cdacadc89bb3b9cffdb2f2fc70401ee"
+          },
+          {
+            "identifier": "letter_continue",
+            "before": "da55d8f30743bc1713f61f7bfc9a6833b3444fdcc140d5a28566456848ffbbec"
+          },
+          {
+            "identifier": "enhanceDefinitions",
+            "before": "447eb0fe3ee5318f1f29bcddb9f01b459171324efb78ab36087c58cc7b23fee2"
+          },
+          {
+            "identifier": "letter_act",
+            "before": "a3b3caffc88b1005ffd7a5467625754f475f75c2014171251392ae4edf55acdc"
+          },
+          {
+            "identifier": "letter_character",
+            "before": "66a498c1d8179e453fd398a73f5a3de9ab2ea0b885611d8654d58d34a0a3241d"
+          },
+          {
+            "identifier": "letter_speech",
+            "before": "22b26ee31d3e6b16a4c377f70a41fab3d5742359b02fba81d4b8fea35809cd18"
+          },
+          {
+            "identifier": "letter_agency",
+            "before": "ca401acf67de5a463da5a5b5fcecd8230f773f0fb2178aca4f1959c952c662dd"
+          },
+          {
+            "identifier": "letter_bond",
+            "before": "5567474bad98886ec967acb9ca1a90ce4937d257831f665ec953461b8cd542f8"
+          },
+          {
+            "identifier": "letter_growth",
+            "before": "6bde8f20dda44cf94bc6b05e72db1c48744a3126afda7e773a3c54653d1fd492"
+          },
+          {
+            "identifier": "nsfw",
+            "before": "84a3f0e11c3e78b7f432f79fa7614f60bb10d6fc3b89c11ae846651dabf1fb71"
+          },
+          {
+            "identifier": "letter_causal",
+            "before": "47d349843b20104aba321fd6dce75c535cd2bd4bc899e527325c01d319b0ae87"
+          },
+          {
+            "identifier": "letter_rules",
+            "before": "9b1902fa4d6e5915dab806ed7d6be14496db3cb67b6609e1a7325c8b4c072079"
+          },
+          {
+            "identifier": "letter_knowledge",
+            "before": "a10184fa0172eb0d7581effb2bd5bbf3d729b31a01d9c88326c8e134a900a239"
+          },
+          {
+            "identifier": "letter_npc",
+            "before": "08adc3f896061382e1ca872cda0c728ebcaa06cc897d533ee3bc4d942d5d992c"
+          },
+          {
+            "identifier": "letter_both",
+            "before": "ef60fb30822b201ac50202bd1bbacabb7aef51faa1cdc3f4ed164b07f7cb0968"
+          },
+          {
+            "identifier": "letter_part_face",
+            "before": "47df7bda34788054c7fee569deae9885511d6fbf42e5d8e8b64f642c97728f7d"
+          },
+          {
+            "identifier": "letter_part_chest",
+            "before": "01e7220f973220cc3ad119c9636d445d6e6a2c5d22d5e533ed1abc467df6bdd4"
+          },
+          {
+            "identifier": "letter_part_hips",
+            "before": "95481035f59e08a8ad6e59a7c6d076bf4b5aa24b55b9353a5966eac98cf5cd01"
+          },
+          {
+            "identifier": "letter_part_legs",
+            "before": "6c5abb405574722ee8485e740ad7efdfac47561974eae5f9f67b9d971dc08e4f"
+          },
+          {
+            "identifier": "letter_part_feet",
+            "before": "408d8663eeef57ef1f128ab79f2b7da5e96adb682e92434638ffc113268a35d9"
+          },
+          {
+            "identifier": "letter_subtle",
+            "before": "11c1ed12bd99490cf9288fac8ec953beaa3f0a02eb19b38cb7c8c47214b8056e"
+          },
+          {
+            "identifier": "letter_wild",
+            "before": "959a26a7bca7ad8ac0d5cecb5c7cbd8d2bb682d6c4a4a54381e02638497da97c"
+          },
+          {
+            "identifier": "letter_design",
+            "before": "7c58a31e0bb26dbc5920d937f370cf6658f73395f2180764f2f8da9e3739078d"
+          },
+          {
+            "identifier": "letter_ink",
+            "before": "6998626c0bd10b18859f19a19f1619688b9e7c6b1d93fbe851c454ebb2b56db0"
+          },
+          {
+            "identifier": "letter_psych",
+            "before": "95c5a97a2522e5fe18c81d6e66bdfe14b27d834b19c34380190da41cd0fe3a3b"
+          },
+          {
+            "identifier": "letter_symbols",
+            "before": "f11e83bbbad98848d89db28b5070d4d3c6173e32232c8118c88207147e0e5e78"
+          },
+          {
+            "identifier": "letter_emoji",
+            "before": "b319fe346f764fe37ca1e7f6d5483679b66c507ba600d8756ee3884835f9fb7a"
+          },
+          {
+            "identifier": "douluo_action_choices",
+            "before": "11a99caef7f847e1c2614509819912f59aab332f66110e71870fc722eb527e38"
+          },
+          {
+            "identifier": "letter_range",
+            "before": "47c0b990e8ac228f8f82bd5e2e04f54dc6eb45e017c0f3ee8d0412ecd8efc965"
+          },
+          {
+            "identifier": "letter_free",
+            "before": "55e611fd96c9de324b3433bb5f735fa9756d723923fcd655fa07fbede4b2d496"
+          },
+          {
+            "identifier": "letter_space",
+            "before": "ef0b92ac0729d4125f2d4a0556182b489c2bd770b9cab030d529e05aaeffae3e"
+          },
+          {
+            "identifier": "letter_conflict",
+            "before": "37da6ab2579b2743a209deb3f53951e937869cfc5cfa9441e3ba99d6c47a08df"
+          },
+          {
+            "identifier": "letter_ending",
+            "before": "483202b275841caeb4c4331426b2d8ae67e444c314de724b16f01b5e89e9b5c9"
+          },
+          {
+            "identifier": "letter_notes",
+            "before": "ab3545bfc0a653669ee8d51e7d8486b52595d41668c12cd5c7e0cadf24c8b31f"
+          },
+          {
+            "identifier": "letter_format",
+            "before": "31263dadd8993f726260a6996c7c18ed6955bd096c369e757e4f59aaea6bdec2"
+          }
+        ],
+        "retired": [
+          {
+            "identifier": "letter_stream",
+            "before": "74c755fbf85237f3ef7527c8c5385bce75b9a63dab54e1483e68060297ef3a52"
+          }
+        ],
+        "callbacks": {},
+        "origins": {
+          "b82b079a28c3c6e24d32d31ede655d9e1bc9402288e553fe6b067977aedda035": "d49300494b06bf9c1fbab695"
+        },
+        "originRows": [
+          "letter_stream"
+        ]
+      }
     },
     "cardMeta": {
       "label": "角色卡开场白与描述（按需勾选）",
-      "version": "3.2.12",
-      "path": "releases/d49300494b06bf9c1fbab695/card-meta.json",
-      "sha256": "b58de64a6105ecbc3b9bc9de4b1212d5c2d5fa85b4c8cc255d9e679a622a7d06",
+      "version": "3.2.13",
+      "path": "releases/c1673bbe15af302fc0296236/card-meta.json",
+      "sha256": "4fbc68a4b989bb2c8c8ab631e28d84e1765162d462574504b9f9874512f8e8e0",
       "bytes": 419221
     }
   },
-  "releaseVersion": "3.2.12"
+  "releaseVersion": "3.2.13"
 }
