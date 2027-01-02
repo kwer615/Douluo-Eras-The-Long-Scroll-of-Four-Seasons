@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "0c1d8b9bd273c9006e106ef7",
+  "revision": "e4092e587d41d53015e6daef",
   "history": {
     "1d20460b3f74df29ce7cc358": {
       "scripts": {
@@ -1819,45 +1819,250 @@
         "sha256": "00b6679ec14a26e3f54909c54878204354a646b1dbe6ed785534479ed79ada7a",
         "bytes": 419280
       }
+    },
+    "0c1d8b9bd273c9006e106ef7": {
+      "scripts": {
+        "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
+        "version": "3.3.4",
+        "path": "releases/0c1d8b9bd273c9006e106ef7/scripts.json",
+        "sha256": "25d3e42ffe8ffbdbd30c8dd85782a8604cbe73f17369b9ae507df01b6318cb47",
+        "bytes": 1600223
+      },
+      "regex": {
+        "label": "角色卡正则规则",
+        "version": "3.3.4",
+        "path": "releases/0c1d8b9bd273c9006e106ef7/regex.json",
+        "sha256": "2566193bd12762591788c5e6c88f64e01bfae8eb77348e0c74b9d337032df279",
+        "bytes": 3422
+      },
+      "worldbook": {
+        "label": "主世界书（斗罗纪元·四时长卷 v3.3.4）",
+        "version": "3.3.4",
+        "path": "releases/0c1d8b9bd273c9006e106ef7/worldbook.json",
+        "sha256": "b6b7fccb403a07b4e999090255c7276307e0e00fd76da9bda86358ee80d6b1df",
+        "bytes": 3006547
+      },
+      "preset": {
+        "label": "配套预设（k喵喵喵喵 v3.3.4）",
+        "version": "3.3.4",
+        "path": "releases/0c1d8b9bd273c9006e106ef7/preset.json",
+        "sha256": "a329d1333e060f13e329a2945e4abe475a06a9cdf919967e0de5adc1b4888ed5",
+        "bytes": 585940,
+        "promptDelta": {
+          "from": "41e8da0b7c36051b52b0b503",
+          "rows": [
+            {
+              "identifier": "main",
+              "before": "b9e022d722df46fc47e45e3bd3f1bb5b3b78bdfd263556391fdb067de1a49a2a"
+            },
+            {
+              "identifier": "letter_ground",
+              "before": "59e08dbc845e1df4186bc022ed397c4085598bfbe92507f873e651bdd11c5fa1"
+            },
+            {
+              "identifier": "letter_serial",
+              "before": "dac110da3c09a4b98e712e7954df5217ae5ecd24a9f32a36dbda9c973fe6d029"
+            },
+            {
+              "identifier": "letter_adapt",
+              "before": "4fee1a769520b8021a0f6d8eb678fc78a9ffcf83708b6f25da07ffa5d5a18acb"
+            },
+            {
+              "identifier": "letter_detail",
+              "before": "d78bf3e88b63cb7d71bdceba33ab5dc428dbc45e42785b8ee1baab0819e7da81"
+            },
+            {
+              "identifier": "letter_near",
+              "before": "d8294c5c8fe51cd6660e27b9fdcacca2e2ec41a3d0163e04f941a2c7396b25f2"
+            },
+            {
+              "identifier": "letter_senses",
+              "before": "8eec6d7ad0174d236a8b27e838d687236278481bc061fe32f4bf0ef731f1069b"
+            },
+            {
+              "identifier": "letter_ordinary",
+              "before": "72a914b7f5fb8c3915483e34b0712023d975c94d15b58888b65ad9b873565b91"
+            },
+            {
+              "identifier": "letter_tender",
+              "before": "60965d70ccbb5f4a96ae9fa04a1bcb8af6e4371c017929ee165e76db43de98f8"
+            },
+            {
+              "identifier": "letter_rest",
+              "before": "49f110a44b71c777bc34ead9f524245463383f2aeb15aba9a7b89612ccd9f947"
+            },
+            {
+              "identifier": "letter_camera",
+              "before": "830e6e1154fa925b7c434b7b6214e18523d18ec94f09a30e5390d4cc83ae1502"
+            },
+            {
+              "identifier": "letter_setting",
+              "before": "f1f0a073eed4aa1d6bc39020f7c42e40293ed1fba013e2d0d7834cae4589861e"
+            },
+            {
+              "identifier": "letter_wit",
+              "before": "417ace198100ac4a6a3fc5188b01b684ca31e9977b72e74c0cbf80b1e7cdec10"
+            },
+            {
+              "identifier": "letter_paragraph",
+              "before": "f7ce9bacad02ba196d22a7fab0e95fad71c67c5ed3a438d896ac6730c555f21f"
+            },
+            {
+              "identifier": "letter_language",
+              "before": "d6e3273e3cef80c4669f1b06b0aa0aaa0ae2992cafe048b3613a710f6afe4286"
+            },
+            {
+              "identifier": "letter_polish",
+              "before": "d35a5a23bb87a97280b6cf4394cb45f47d1ba6e8263aa4ad701c9d6ac5f38222"
+            },
+            {
+              "identifier": "letter_continue",
+              "before": "a34ecd9d2dadabe94286853b554191ce5b228b142de4147fb34f8d9786ba6cb3"
+            },
+            {
+              "identifier": "enhanceDefinitions",
+              "before": "858ba519004926c5b91b254b42fe32f271356c15bc257bee3ed357d00f0b7c63"
+            },
+            {
+              "identifier": "letter_character",
+              "before": "666265819ec2becf398009d5e8d7bc51b18cde5cd78ac565c2244d0915fc9047"
+            },
+            {
+              "identifier": "letter_speech",
+              "before": "95b29247ac5542cb5c898e37d0e2f2d7b4182bc1e7b2f9dc8fe4f2e3be951f80"
+            },
+            {
+              "identifier": "letter_agency",
+              "before": "075f5020961f3bf84b01d34d32156d92fc74fc3f85b6637428ccc40d549c965e"
+            },
+            {
+              "identifier": "letter_bond",
+              "before": "8ff0e021ec21e0af5d50148d8c6d34abe1e7bc1ff53a383220cac8cc9d7a5e39"
+            },
+            {
+              "identifier": "letter_growth",
+              "before": "a4c97ad30c98291d107b6e0c10776acb7cd8c8bbd75e9ded302949dcb9a0ad82"
+            },
+            {
+              "identifier": "letter_causal",
+              "before": "26ec862765746dace89b89d7c3117b962aeabd39277df9f7cbefc22448cc159d"
+            },
+            {
+              "identifier": "letter_knowledge",
+              "before": "fa2a19f9b0ba5cfd17fe87392b2e1cfd16ebeaa625cf984fbd753a915e9bca9a"
+            },
+            {
+              "identifier": "letter_npc",
+              "before": "3c68ee2831fcf1090d60d52201bfa9ac8cdd64b6c4d1e3ebbd7b62ca06fd0224"
+            },
+            {
+              "identifier": "letter_part_face",
+              "before": "86ece169a9cc91fff004ad37b3221a2c869b4710831e15a5c9e02d09d5711846"
+            },
+            {
+              "identifier": "letter_part_chest",
+              "before": "28b87a9c4e30fd7e74dbc8dff0616e4c4b58ac3f82a7229c1e0bacc21a5b9d1a"
+            },
+            {
+              "identifier": "letter_part_hips",
+              "before": "8ce631e2ebaab7da033ab74d78c3b8b06ebd122e0ccc7f2b18d0ff5c35c3103a"
+            },
+            {
+              "identifier": "letter_part_legs",
+              "before": "e068a9246d4861eb482c93fbe1a14783732c5868d78b0ea88cb606b9016f01a2"
+            },
+            {
+              "identifier": "letter_part_feet",
+              "before": "ed4e033b3489659a1ee15c2fac492d00b1276b2f883f6c4ca9675820a6b6b39e"
+            },
+            {
+              "identifier": "letter_ink",
+              "before": "323532415de53f6fb2d4344aae511fa3222484d5bbc7595be3d93321a60f4567"
+            },
+            {
+              "identifier": "douluo_core",
+              "before": "bdf00d7461487797f8cac0c46ff088ad98cc0e4008ecde188566a13b67e5558b"
+            },
+            {
+              "identifier": "douluo_character_fidelity",
+              "before": "3d536966042728098586bea3d7dfc27f9a3b9efb94c7aa00daf30f77a4ee5e08"
+            },
+            {
+              "identifier": "douluo_memory_contract",
+              "before": "10d8f8817148308523df4a7cbdcbce779d49c124b5becbb00ceae6a9d03974a3"
+            },
+            {
+              "identifier": "douluo_style_beautify",
+              "before": "2b249231784953fc559a4cfdc152aca85f70bf5059cd76aeb791881b72452a6c"
+            },
+            {
+              "identifier": "letter_range",
+              "before": "9b1c9ed9eef25f222f4489bcfe1af20cc591d5186605a1dffd5f86d0b240c5b2"
+            },
+            {
+              "identifier": "letter_ending",
+              "before": "151949dede15712ff77cf0a174d799c20cfc8c703143f3ba46915577e5060151"
+            },
+            {
+              "identifier": "letter_notes",
+              "before": "59b2db9caa8998041daad4d26216128ef38865ef45fd24002165a9d949e9d97c"
+            }
+          ],
+          "retired": [],
+          "callbacks": {},
+          "origins": {
+            "b82b079a28c3c6e24d32d31ede655d9e1bc9402288e553fe6b067977aedda035": "d49300494b06bf9c1fbab695"
+          },
+          "originRows": [
+            "letter_stream"
+          ]
+        }
+      },
+      "cardMeta": {
+        "label": "角色卡开场白与描述（按需勾选）",
+        "version": "3.3.4",
+        "path": "releases/0c1d8b9bd273c9006e106ef7/card-meta.json",
+        "sha256": "35eca6e5c94c27e6ba7b16ada35db063d280e583c0f299c9616cab99ea7ee464",
+        "bytes": 419280
+      }
     }
   },
   "product": "四时长卷 · 3.2 起",
-  "version": "3.3.4",
-  "releasedAt": "2027-01-02T10:57:41.104Z",
+  "version": "3.3.5",
+  "releasedAt": "2027-01-02T15:12:14.162Z",
   "repo": "kwer615/Douluo-Eras-The-Long-Scroll-of-Four-Seasons",
   "branch": "main",
   "changelog": [
-    "更新五项部位特化与 K喵碎碎念的提示，调整正文和手记的篇幅表述。",
-    "对白花字扩展到 14 种，新增 5 组动效，支持角色专属配色。普通聊天和流式气泡共用新版样式。",
-    "新导入的预设在两组提示顺序中均默认关闭工具通道，已有存档保留个人开关。"
+    "修复斗三零班第一课漏掉第 112 章基础实战训练的问题，分开处理十天后的训练和测试。",
+    "补齐斗一至斗四及神界的原著章节对应关系，修复单场续写、重掷和跨场衔接时漏章的问题。"
   ],
   "components": {
     "scripts": {
       "label": "卡内运行脚本（状态栏 / 记忆引擎 / 防幻觉 / 热更新）",
-      "version": "3.3.4",
-      "path": "releases/0c1d8b9bd273c9006e106ef7/scripts.json",
-      "sha256": "25d3e42ffe8ffbdbd30c8dd85782a8604cbe73f17369b9ae507df01b6318cb47",
-      "bytes": 1600223
+      "version": "3.3.5",
+      "path": "releases/e4092e587d41d53015e6daef/scripts.json",
+      "sha256": "415fc46ebac73139026e6ac7ec7d221af6631de7a8aef6c572c3beb4a3f4f0a9",
+      "bytes": 1605923
     },
     "regex": {
       "label": "角色卡正则规则",
-      "version": "3.3.4",
-      "path": "releases/0c1d8b9bd273c9006e106ef7/regex.json",
-      "sha256": "2566193bd12762591788c5e6c88f64e01bfae8eb77348e0c74b9d337032df279",
+      "version": "3.3.5",
+      "path": "releases/e4092e587d41d53015e6daef/regex.json",
+      "sha256": "a958583511d4e59a854c3b396061021e25b7c8eacdc56323da7735ba06607209",
       "bytes": 3422
     },
     "worldbook": {
-      "label": "主世界书（斗罗纪元·四时长卷 v3.3.4）",
-      "version": "3.3.4",
-      "path": "releases/0c1d8b9bd273c9006e106ef7/worldbook.json",
-      "sha256": "b6b7fccb403a07b4e999090255c7276307e0e00fd76da9bda86358ee80d6b1df",
+      "label": "主世界书（斗罗纪元·四时长卷 v3.3.5）",
+      "version": "3.3.5",
+      "path": "releases/e4092e587d41d53015e6daef/worldbook.json",
+      "sha256": "831e7ee63c288ab3ffbb87d27704dd1ecc7324d30793b2a30b3b8c1154f16247",
       "bytes": 3006547
     },
     "preset": {
-      "label": "配套预设（k喵喵喵喵 v3.3.4）",
-      "version": "3.3.4",
-      "path": "releases/0c1d8b9bd273c9006e106ef7/preset.json",
-      "sha256": "a329d1333e060f13e329a2945e4abe475a06a9cdf919967e0de5adc1b4888ed5",
+      "label": "配套预设（k喵喵喵喵 v3.3.5）",
+      "version": "3.3.5",
+      "path": "releases/e4092e587d41d53015e6daef/preset.json",
+      "sha256": "53b22da4bce37b8fbc5d400580d7b27b0b673ad02831d69d0bb55ea0c6e5a1a1",
       "bytes": 585940,
       "promptDelta": {
         "from": "41e8da0b7c36051b52b0b503",
@@ -2031,11 +2236,11 @@
     },
     "cardMeta": {
       "label": "角色卡开场白与描述（按需勾选）",
-      "version": "3.3.4",
-      "path": "releases/0c1d8b9bd273c9006e106ef7/card-meta.json",
-      "sha256": "35eca6e5c94c27e6ba7b16ada35db063d280e583c0f299c9616cab99ea7ee464",
+      "version": "3.3.5",
+      "path": "releases/e4092e587d41d53015e6daef/card-meta.json",
+      "sha256": "a6633ac9c8c91403de1cac96ac94a2f3fa1a955d9c4ba2d5437d71dd39de257a",
       "bytes": 419280
     }
   },
-  "releaseVersion": "3.3.4"
+  "releaseVersion": "3.3.5"
 }
